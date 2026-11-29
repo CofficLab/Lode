@@ -37,7 +37,7 @@ final class LaunchBudgetGateTests: LodeKernelTestCase {
     }
 
     private var baselineURL: URL {
-        // 基线随测试 bundle 打包（project.yml / xcproj 的 resources）：
+        // 基线随测试 bundle 打包（Xcode 工程的 resources）：
         // 宿主 App 运行时读源码树会触发跨卷文件访问授权并挂起测试。
         Bundle(for: Self.self).url(forResource: "launch-baseline", withExtension: "json")!
     }
