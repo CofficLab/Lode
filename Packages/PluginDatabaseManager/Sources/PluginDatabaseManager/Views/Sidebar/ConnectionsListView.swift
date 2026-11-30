@@ -10,7 +10,8 @@ import LumiUI
 /// - 顶部 ``DatabaseSidebarHeaderBar``（标题 Connections + 加号 + 切换 + 更多菜单）；
 ///   「更多」菜单承载 Add Connection / Import Connections / Disconnect；
 /// - 列表项展示图标、连接名、类型/host 副标题；当前连接显示绿色圆点；
-/// - 右键上下文菜单提供「Edit / Delete」入口，Delete 需二次确认。
+/// - 右键上下文菜单提供「Copy Connection / Copy with Password / Edit / Delete」入口；
+///   含密码复制与 Delete 均需二次确认。
 struct ConnectionsListView: View {
     @LumiUI.LumiTheme private var theme: any LumiUITheme
 
@@ -25,6 +26,8 @@ struct ConnectionsListView: View {
     @State private var editingConfig: DatabaseConfig?
     /// 等待删除确认的连接。
     @State private var configPendingDeletion: DatabaseConfig?
+    /// 等待「含密码复制」确认的连接。
+    @State private var configPendingCopyWithPassword: DatabaseConfig?
     /// 连接导入面板是否展示。
     @State private var showImportSheet: Bool = false
 
@@ -113,6 +116,26 @@ struct ConnectionsListView: View {
             if let config = configPendingDeletion {
                 Text(pluginLocalization.string("The saved settings for “\(config.name)” will be removed. This cannot be undone."))
             }
+        }
+        .confirmationDialog(
+            pluginLocalization.string("Copy connection with password?"),
+            isPresented: Binding(
+                get: { configPendingCopyWithPassword != nil },
+                set: { if !$0 { configPendingCopyWithPassword = nil } }
+            ),
+            titleVisibility: .visible
+        ) {
+            Button(pluginLocalization.string("Copy")) {
+                if let config = configPendingCopyWithPassword {
+                    copyConnection(config, includePassword: true)
+                }
+                configPendingCopyWithPassword = nil
+            }
+            Button(pluginLocalization.string("Cancel"), role: .cancel) {
+                configPendingCopyWithPassword = nil
+            }
+        } message: {
+            Text(pluginLocalization.string("The password will be placed on the clipboard as plain text. Only share it with people you trust."))
         }
     }
 
@@ -232,6 +255,17 @@ struct ConnectionsListView: View {
         .accessibilityIdentifier("database.connections.row.\(config.name)")
         .contextMenu {
             Button {
+                copyConnection(config, includePassword: false)
+            } label: {
+                Label(pluginLocalization.string("Copy Connection"), systemImage: "doc.on.doc")
+            }
+            Button {
+                configPendingCopyWithPassword = config
+            } label: {
+                Label(pluginLocalization.string("Copy with Password"), systemImage: "lock.doc")
+            }
+            Divider()
+            Button {
                 editingConfig = config
             } label: {
                 Label(pluginLocalization.string("Edit"), systemImage: "pencil")
@@ -242,6 +276,13 @@ struct ConnectionsListView: View {
                 Label(pluginLocalization.string("Delete"), systemImage: "trash")
             }
         }
+    }
+
+    /// 把连接的全部设置序列化为 JSON 写入剪贴板，便于分享给其他人导入。
+    private func copyConnection(_ config: DatabaseConfig, includePassword: Bool) {
+        guard let json = ConnectionSharing.jsonString(for: config, includePassword: includePassword) else { return }
+        NSPasteboard.general.clearContents()
+        NSPasteboard.general.setString(json, forType: .string)
     }
 
     /// 安全模式彩色标签：readOnly 用 error 语义色、confirmWrites 用 warning 语义色，
