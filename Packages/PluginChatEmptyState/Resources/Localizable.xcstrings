@@ -32,6 +32,36 @@
             "state" : "translated",
             "value" : "可以詢問資料表結構、起草 SQL，或解釋一段查詢。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキーマについて質問したり、SQL を作成したり、クエリを説明させたりできます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스키마에 대해 질문하고 SQL을 작성하거나 쿼리를 설명해 보세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pregunta sobre tu esquema, redacta SQL o explica una consulta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posez des questions sur votre schéma, rédigez du SQL ou expliquez une requête."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frag nach deinem Schema, entwirf SQL oder lass dir eine Abfrage erklären."
+          }
         }
       }
     },
@@ -65,6 +95,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關於你的資料庫，需要我做什麼？"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "データベースについて何をお手伝いしましょうか？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "데이터베이스에 대해 무엇을 도와드릴까요?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿En qué puedo ayudarte con tu base de datos?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comment puis-je vous aider avec votre base de données ?"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie kann ich dir mit deiner Datenbank helfen?"
           }
         }
       }

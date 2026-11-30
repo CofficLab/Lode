@@ -881,6 +881,11 @@
 				"zh-Hans",
 				"zh-Hant",
 				"zh-TW",
+				ja,
+				ko,
+				es,
+				fr,
+				de,
 			);
 			mainGroup = B4B0B563D1D5EA22662F37A4;
 			minimizedProjectReferenceProxies = 1;
