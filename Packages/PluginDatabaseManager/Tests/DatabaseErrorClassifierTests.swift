@@ -6,6 +6,9 @@ import Testing
 import MySQLNIO
 import NIOCore
 #endif
+#if canImport(PostgresNIO)
+import PostgresNIO
+#endif
 #if canImport(Network)
 import Network
 #endif
@@ -111,6 +114,38 @@ struct DatabaseErrorClassifierTests {
     func sqlStateMapping(sqlState: String, expected: DatabaseErrorCategory) {
         #expect(DatabaseErrorClassifier.category(ofSQLState: sqlState) == expected)
     }
+
+    // MARK: - PostgreSQL 错误细节
+
+    #if canImport(PostgresNIO)
+    @Test func pgServerMessageIsShownVerbatim() {
+        let detail = DatabaseErrorClassifier.detail(
+            of: PSQLError.Code.server,
+            serverMessage: "password authentication failed for user \"postgres\""
+        )
+        #expect(detail == "password authentication failed for user \"postgres\"")
+    }
+
+    @Test func pgMissingPasswordGetsReadableDetail() {
+        let detail = DatabaseErrorClassifier.detail(
+            of: PSQLError.Code.authMechanismRequiresPassword,
+            serverMessage: nil
+        )
+        #expect(detail.contains("no password"))
+    }
+
+    @Test func pgClientSideCodesGetReadableDetail() {
+        #expect(DatabaseErrorClassifier.detail(of: PSQLError.Code.queryCancelled, serverMessage: nil).contains("cancelled"))
+        #expect(DatabaseErrorClassifier.detail(of: PSQLError.Code.serverClosedConnection, serverMessage: nil).contains("closed"))
+        #expect(DatabaseErrorClassifier.detail(of: PSQLError.Code.connectionError, serverMessage: nil).contains("reach the server"))
+        #expect(DatabaseErrorClassifier.detail(of: PSQLError.Code.saslError, serverMessage: nil).contains("Password authentication failed"))
+    }
+
+    @Test func pgUnknownCodeFallsBackToCodeDescription() {
+        let detail = DatabaseErrorClassifier.detail(of: PSQLError.Code.poolClosed, serverMessage: nil)
+        #expect(detail.contains("poolClosed"))
+    }
+    #endif
 
     // MARK: - DatabaseError 与文本兜底（含 SQLite errmsg）
 
