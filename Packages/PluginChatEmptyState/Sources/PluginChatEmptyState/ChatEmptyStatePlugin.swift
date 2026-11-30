@@ -152,6 +152,7 @@ public final class ChatEmptyStatePlugin: SuperPlugin, SuperLog {
              let .persisted(_, conversationID),
              let .updated(conversationID),
              let .deleted(_, conversationID),
+             let .truncated(_, conversationID),
              let .cleared(conversationID):
             return conversationID
         }
