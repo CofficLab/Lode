@@ -29,7 +29,6 @@ struct ConnectionFormView: View {
     @State private var safeMode: ConnectionSafeMode = .off
     @State private var group = ""
     @State private var color: ConnectionColor = .none
-    @State private var startupSQL = ""
     @State private var passwordSourceKind: PasswordSourceKind = .keychain
     @State private var passwordFilePath = ""
     @State private var passwordVariableName = ""
@@ -217,7 +216,6 @@ struct ConnectionFormView: View {
                 safeModePicker
                 agentAccessRow
                 organizationSection
-                startupSQLSection
             }
         }
     }
@@ -435,27 +433,6 @@ struct ConnectionFormView: View {
         }
     }
 
-    /// 连接级 startup SQL：每次连接成功后自动执行的会话引导脚本（可多语句）。
-    @ViewBuilder
-    private var startupSQLSection: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(pluginLocalization.string("Startup SQL"))
-                .font(.appCaption)
-                .foregroundColor(theme.textSecondary)
-            Text(pluginLocalization.string("Runs after each successful connection. Failures don't block the connection."))
-                .font(.appMicro)
-                .foregroundColor(theme.textTertiary)
-                .fixedSize(horizontal: false, vertical: true)
-            TextEditor(text: $startupSQL)
-                .font(.appBody)
-                .scrollContentBackground(.hidden)
-                .padding(6)
-                .frame(height: 72)
-                .background(theme.surface, in: .rect(cornerRadius: 8))
-                .overlay(RoundedRectangle(cornerRadius: 8).stroke(theme.appSubtleBorder, lineWidth: 1))
-        }
-    }
-
     /// 颜色标签 → LumiUI 主题语义色（与侧边栏连接行圆点一致）。
     private func themeColor(for color: ConnectionColor) -> Color? {
         switch color {
@@ -531,7 +508,6 @@ struct ConnectionFormView: View {
         safeMode = editing.safeMode
         group = editing.group ?? ""
         color = editing.connectionColor
-        startupSQL = editing.startupSQL ?? ""
         if let source = editing.passwordSource {
             passwordSourceKind = source.kind
             passwordFilePath = source.filePath ?? ""
@@ -670,10 +646,9 @@ struct ConnectionFormView: View {
         }
         // 安全模式适用于所有引擎（off 档移除该键，回退默认）。
         config = config.withSafeMode(safeMode)
-        // 组织选项（分组/颜色/startup SQL）适用于所有引擎；空值移除对应键。
+        // 组织选项（分组/颜色）适用于所有引擎；空值移除对应键。
         config = config.withGroup(group)
         config = config.withConnectionColor(color)
-        config = config.withStartupSQL(startupSQL)
         // 密码来源仅对网络引擎有意义；按来源校验必填字段，默认 Keychain 移除该键。
         if type.capabilities.supportsPasswordSources {
             let source = ConnectionPasswordSource(

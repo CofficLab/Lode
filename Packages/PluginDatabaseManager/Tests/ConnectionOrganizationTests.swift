@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import DatabaseManagerPlugin
 
-/// 连接组织模型：分组名、颜色标签、startup SQL 的 options 往返、归一化与共存。
+/// 连接组织模型：分组名、颜色标签的 options 往返、归一化与共存。
 struct ConnectionOrganizationTests {
     private func baseConfig() -> DatabaseConfig {
         DatabaseConfig(name: "db", type: .postgresql, host: "db.internal", port: 5432, database: "testdb", username: "u")
@@ -48,37 +48,16 @@ struct ConnectionOrganizationTests {
         #expect(config.connectionColor == .none)
     }
 
-    @Test("startup SQL 往返；trim 外层空白但保留内部换行/分号")
-    func startupSQLRoundTrip() {
-        let sql = "SET statement_timeout = 5000;\nSET search_path TO app;"
-        let config = baseConfig().withStartupSQL("  \(sql)  ")
-        #expect(config.startupSQL == sql)
-    }
-
-    @Test("未设置/全空白 startup SQL 为 nil 并移除键")
-    func startupSQLEmptyClears() {
-        #expect(baseConfig().startupSQL == nil)
-        let config = baseConfig().withStartupSQL("SELECT 1;")
-        #expect(config.startupSQL != nil)
-        let blank = config.withStartupSQL("   ")
-        #expect(blank.startupSQL == nil)
-        #expect(blank.options == nil)
-        let removed = config.withStartupSQL(nil)
-        #expect(removed.startupSQL == nil)
-    }
-
-    @Test("分组/颜色/startup 与安全模式、SSL、SSH 共存")
+    @Test("分组/颜色与安全模式、SSL、SSH 共存")
     func coexistsWithOtherOptions() {
         let config = baseConfig()
             .withGroup("Production")
             .withConnectionColor(.red)
-            .withStartupSQL("SET statement_timeout = 5000;")
             .withSafeMode(.readOnly)
             .withSSLOption(.verifyFull)
             .withSSHConfig(ConnectionSSHConfig(host: "jump", username: "u", password: "p"))
         #expect(config.group == "Production")
         #expect(config.connectionColor == .red)
-        #expect(config.startupSQL == "SET statement_timeout = 5000;")
         #expect(config.safeMode == .readOnly)
         #expect(config.sslOption == .verifyFull)
         #expect(config.sshConfig?.host == "jump")
@@ -89,10 +68,8 @@ struct ConnectionOrganizationTests {
         let config = baseConfig()
             .withGroup("Prod")
             .withConnectionColor(.blue)
-            .withStartupSQL("SELECT 1;")
             .withGroup(nil)
             .withConnectionColor(.none)
-            .withStartupSQL(nil)
         #expect(config.options == nil)
     }
 

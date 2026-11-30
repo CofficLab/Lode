@@ -18,7 +18,6 @@ struct ConnectionSharingTests {
             options: [
                 "group": "production",
                 "color": "red",
-                "startupSQL": "SET search_path TO app",
                 "safeMode": "readOnly",
             ]
         )
@@ -44,7 +43,6 @@ struct ConnectionSharingTests {
         #expect(decoded.options == config.options)
         #expect(decoded.group == "production")
         #expect(decoded.connectionColor == .red)
-        #expect(decoded.startupSQL == "SET search_path TO app")
         #expect(decoded.safeMode == .readOnly)
     }
 

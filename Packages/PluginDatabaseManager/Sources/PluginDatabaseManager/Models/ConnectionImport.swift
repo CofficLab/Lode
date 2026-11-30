@@ -118,9 +118,6 @@ enum ConnectionImporter {
             if let hex = trimmedString(entry["statusColor"]) {
                 config = config.withConnectionColor(color(fromHex: hex))
             }
-            if let startup = trimmedString(entry["StartupCommands"]) {
-                config = config.withStartupSQL(startup)
-            }
             result.append(config)
         }
         return sortedForDisplay(result)
