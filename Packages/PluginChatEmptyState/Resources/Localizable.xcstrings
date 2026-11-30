@@ -62,6 +62,66 @@
             "state" : "translated",
             "value" : "Frag nach deinem Schema, entwirf SQL oder lass dir eine Abfrage erklären."
           }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiedi informazioni sul tuo schema, sulla bozza dell'SQL o spiega una query."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pergunte sobre seu esquema, rascunhe SQL ou explique uma consulta."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спросите о вашей схеме, набросайте SQL или объясните запрос."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسأل عن مخططك، أو قم بصياغة مسودة SQL، أو اشرح استعلامًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şemanız hakkında soru sorun, SQL taslağı hazırlayın veya bir sorguyu açıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vraag naar uw schema, stel een SQL op of leg een vraag uit."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapytaj o swój schemat, przygotuj wersję roboczą SQL lub wyjaśnij zapytanie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hỏi về lược đồ của bạn, bản nháp SQL hoặc giải thích một truy vấn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถามเกี่ยวกับสคีมา ร่าง SQL หรืออธิบายแบบสอบถาม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tanyakan tentang skema Anda, draf SQL, atau jelaskan kueri."
+          }
         }
       }
     },
@@ -125,6 +185,66 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wie kann ich dir mit deiner Datenbank helfen?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come posso aiutarti con il tuo database?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como posso ajudar com seu banco de dados?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как я могу помочь с вашей базой данных?"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يمكنني المساعدة في قاعدة البيانات الخاصة بك؟"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veritabanınıza nasıl yardımcı olabilirim?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe kan ik helpen met uw database?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak mogę pomóc z Twoją bazą danych?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tôi có thể giúp gì với cơ sở dữ liệu của bạn?"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฉันจะช่วยเรื่องฐานข้อมูลของคุณได้อย่างไร?"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bagaimana saya bisa membantu dengan database Anda?"
           }
         }
       }

@@ -886,7 +886,17 @@
 				es,
 				fr,
 				de,
-			);
+							ar,
+				id,
+				it,
+				nl,
+				pl,
+				"pt-BR",
+				ru,
+				th,
+				tr,
+				vi,
+);
 			mainGroup = B4B0B563D1D5EA22662F37A4;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
