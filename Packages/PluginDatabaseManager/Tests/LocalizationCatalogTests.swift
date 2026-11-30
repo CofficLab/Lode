@@ -102,4 +102,42 @@ struct LocalizationCatalogTests {
             }
         }
     }
+
+    /// 连接失败详情页（``ConnectionFailureStateView``）：分类排查建议按 `hintLocalizationKey`
+    /// 动态取键，扫描不到调用点，故在此逐一校验目录完整性与简体中文译文。
+    @Test func connectionFailureHintsAndUIKeysAreLocalized() throws {
+        let strings = try catalogStrings()
+        let hintKeys: [DatabaseErrorCategory: String] = [
+            .networkUnreachable: "无法连接到服务器。请检查主机地址与端口是否正确、服务器是否在运行，以及防火墙是否放行。",
+            .authenticationFailed: "请检查此连接配置的用户名和密码。",
+            .databaseNotFound: "服务器上不存在该数据库。请检查数据库名称，或先创建它。",
+            .permissionDenied: "该账号没有访问此数据库的权限。请授予权限或改用其他账号。",
+            .syntaxError: "发送到服务器的请求无效。请查看下方详细信息。",
+            .timeout: "服务器未在超时时间内响应。请检查网络与服务器负载，或在连接配置中调大连接超时。",
+            .cancelled: "操作在完成前被取消。",
+            .connectionLost: "连接被服务器中断。服务器可能已重启，或会话被强制断开。",
+            .serverError: "服务器拒绝了该操作。请查看下方详细信息。",
+            .unknown: "请查看下方详细信息了解更多。",
+        ]
+        for (category, hans) in hintKeys {
+            let key = category.hintLocalizationKey
+            #expect(translation(strings, key, "en") == key, "en source mismatch for \(key)")
+            #expect(translation(strings, key, "zh-Hans") == hans, "zh-Hans mismatch for \(key)")
+            for locale in Self.locales {
+                #expect(translation(strings, key, locale) != nil, "\(key) missing \(locale)")
+            }
+        }
+        let uiKeys: [String: String] = [
+            "Type": "类型",
+            "Connection Details": "连接信息",
+            "Error Details": "错误详情",
+        ]
+        for (key, hans) in uiKeys {
+            #expect(translation(strings, key, "en") == key, "en source mismatch for \(key)")
+            #expect(translation(strings, key, "zh-Hans") == hans, "zh-Hans mismatch for \(key)")
+            for locale in Self.locales {
+                #expect(translation(strings, key, locale) != nil, "\(key) missing \(locale)")
+            }
+        }
+    }
 }
