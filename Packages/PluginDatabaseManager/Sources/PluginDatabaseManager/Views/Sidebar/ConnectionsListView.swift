@@ -338,9 +338,11 @@ struct ConnectionsListView: View {
         case .redis:
             return "Redis · \(config.host ?? "127.0.0.1"):\(config.port ?? 6379)"
         case .mysql:
-            return "MySQL · \(config.host ?? "127.0.0.1"):\(config.port ?? 3306)/\(config.database)"
+            let address = "MySQL · \(config.host ?? "127.0.0.1"):\(config.port ?? 3306)"
+            return config.database.isEmpty ? address : "\(address)/\(config.database)"
         case .postgresql:
-            return "PostgreSQL · \(config.host ?? "127.0.0.1"):\(config.port ?? 5432)/\(config.database)"
+            let address = "PostgreSQL · \(config.host ?? "127.0.0.1"):\(config.port ?? 5432)"
+            return config.database.isEmpty ? address : "\(address)/\(config.database)"
         }
     }
 }

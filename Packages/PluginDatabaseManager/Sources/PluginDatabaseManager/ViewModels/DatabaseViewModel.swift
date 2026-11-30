@@ -1666,6 +1666,12 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
         isLoadingSchemaContext = true
         defer { isLoadingSchemaContext = false }
         activeDatabase = config.database
+        // 库名留空时驱动会代连默认库（PG: postgres/同名库，MySQL: 无默认库）；
+        // 取服务器实际落到的库，让库切换器有初始选中项。
+        if activeDatabase?.isEmpty ?? true,
+           let landed = await Self.currentDatabaseName(connection: connection, type: config.type) {
+            activeDatabase = landed
+        }
         activeSchema = config.type == .postgresql ? "public" : nil
         await refreshSchemaLists()
         guard isCurrentConnection(generation, configId: config.id) else { return }
@@ -1692,6 +1698,23 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
             }
         } else {
             availableSchemas = []
+        }
+    }
+
+    /// 连接未指定库时，取服务器实际落到的默认库（PG `current_database()`；MySQL `DATABASE()`，
+    /// 无默认库时为 NULL）。
+    private static func currentDatabaseName(connection: any DatabaseConnection, type: DatabaseType) async -> String? {
+        let sql = type == .postgresql ? "SELECT current_database()" : "SELECT DATABASE()"
+        guard let result = try? await connection.query(sql, params: nil),
+              let row = result.rows.first, let value = row.first else { return nil }
+        switch value {
+        case .string(let name):
+            return name.isEmpty ? nil : name
+        case .data(let data):
+            guard let name = String(data: data, encoding: .utf8), !name.isEmpty else { return nil }
+            return name
+        default:
+            return nil
         }
     }
 
