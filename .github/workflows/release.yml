@@ -41,9 +41,9 @@ jobs:
       - name: Compute release version and tag
         run: |
           set -euo pipefail
-          repo_version="$(awk '/MARKETING_VERSION:/{gsub(/"/, "", $2); print $2; exit}' project.yml)"
+          repo_version="$(awk -F'= ' '/MARKETING_VERSION =/{gsub(/[;"]/, "", $2); print $2; exit}' Lode.xcodeproj/project.pbxproj)"
           [[ "$repo_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || {
-            echo "::error::Invalid MARKETING_VERSION in project.yml: $repo_version"
+            echo "::error::Invalid MARKETING_VERSION in project.pbxproj: $repo_version"
             exit 1
           }
           latest_tag="$(git tag -l 'v*' | sort -V | tail -n 1 || true)"
@@ -63,7 +63,7 @@ jobs:
           echo "Version: ${latest} -> ${version} (build ${build}, tag ${tag})"
           if git show-ref --verify --quiet "refs/tags/${tag}"; then
             if [[ "$(git rev-parse "${tag}^{commit}")" != "$(git rev-parse HEAD)" ]]; then
-              echo "::error::Tag ${tag} already points at another commit; bump MARKETING_VERSION in project.yml or investigate."
+              echo "::error::Tag ${tag} already points at another commit; bump MARKETING_VERSION in project.pbxproj or investigate."
               exit 1
             fi
             echo "Tag ${tag} already targets this commit; the release will be updated in place."
@@ -75,20 +75,6 @@ jobs:
             echo "TAG=${tag}"
             echo "PREVIOUS_TAG=${previous_tag}"
           } >> "$GITHUB_ENV"
-
-      - name: Install XcodeGen
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: "1"
-          HOMEBREW_NO_INSTALL_CLEANUP: "1"
-        run: brew install xcodegen
-
-      - name: Generate Xcode project
-        run: |
-          set -euo pipefail
-          # Same rationale as ci.yml: the committed project.xcproj needs Xcode 27+,
-          # runners ship an older Xcode, so regenerate the legacy project.pbxproj.
-          rm -f Lode.xcodeproj/project.xcproj
-          xcodegen generate
 
       - name: Setup macOS signing
         id: signing

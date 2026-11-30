@@ -1579,7 +1579,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiChat.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.4.2;
+				minimumVersion = 1.5.0;
 			};
 		};
 		60F5741837894BD24C6F2372 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderLPgpt" */ = {
@@ -1603,7 +1603,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiKitLLM.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.2.1;
+				minimumVersion = 1.3.0;
 			};
 		};
 		72022A8F7863F417EFE01231 /* XCRemoteSwiftPackageReference "LumiPluginThemeManager" */ = {
