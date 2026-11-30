@@ -215,4 +215,10 @@ struct DatabaseErrorClassifierTests {
             #expect(!category.localizationKey.isEmpty)
         }
     }
+
+    @Test func everyCategoryHasHintLocalizationKey() {
+        for category in DatabaseErrorCategory.allCases {
+            #expect(!category.hintLocalizationKey.isEmpty)
+        }
+    }
 }

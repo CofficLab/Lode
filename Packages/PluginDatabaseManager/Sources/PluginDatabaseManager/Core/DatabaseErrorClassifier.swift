@@ -63,6 +63,22 @@ public enum DatabaseErrorCategory: String, Sendable, CaseIterable {
             return .none
         }
     }
+
+    /// 连接失败详情页的排查建议文案 key（英文原文）。
+    public var hintLocalizationKey: String {
+        switch self {
+        case .networkUnreachable: return "Check the host and port, and make sure the server is running and reachable."
+        case .authenticationFailed: return "Check the username and password configured for this connection."
+        case .databaseNotFound: return "The database does not exist on this server. Check the name or create it first."
+        case .permissionDenied: return "This account is not allowed to access the database. Grant access or use another account."
+        case .syntaxError: return "The request sent to the server was invalid. Review the details below."
+        case .timeout: return "The server did not respond in time. Check the network or increase the connect timeout."
+        case .cancelled: return "The operation was cancelled before it finished."
+        case .connectionLost: return "The server dropped the connection. It may have restarted or killed the session."
+        case .serverError: return "The server rejected the operation. Review the details below."
+        case .unknown: return "Review the details below for more information."
+        }
+    }
 }
 
 /// 错误条上可执行的恢复动作。
