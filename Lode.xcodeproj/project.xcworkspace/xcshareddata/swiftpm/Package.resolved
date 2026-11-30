@@ -1,969 +1,969 @@
 {
-  "originHash": "f777808a8493e5db0913035e79b46e59fd67572e648c40f4fcccc368d46aa98c",
-  "pins": [
+  "originHash" : "f777808a8493e5db0913035e79b46e59fd67572e648c40f4fcccc368d46aa98c",
+  "pins" : [
     {
-      "identity": "beautiful-mermaid-swift",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lukilabs/beautiful-mermaid-swift",
-      "state": {
-        "revision": "6a23a29e91af8f5b3e9fc09945332ca193bd69ec",
-        "version": "1.0.4"
+      "identity" : "beautiful-mermaid-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lukilabs/beautiful-mermaid-swift",
+      "state" : {
+        "revision" : "6a23a29e91af8f5b3e9fc09945332ca193bd69ec",
+        "version" : "1.0.4"
       }
     },
     {
-      "identity": "elk-swift",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lukilabs/elk-swift",
-      "state": {
-        "revision": "32f8042e3509a4819f00ff9cd46e829ec2b26da0",
-        "version": "1.0.2"
+      "identity" : "elk-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lukilabs/elk-swift",
+      "state" : {
+        "revision" : "32f8042e3509a4819f00ff9cd46e829ec2b26da0",
+        "version" : "1.0.2"
       }
     },
     {
-      "identity": "eventsource",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/mattt/EventSource.git",
-      "state": {
-        "revision": "c3c9534a38895f13a6fd929ea18619c97f889631",
-        "version": "1.6.1"
+      "identity" : "eventsource",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mattt/EventSource.git",
+      "state" : {
+        "revision" : "c3c9534a38895f13a6fd929ea18619c97f889631",
+        "version" : "1.6.1"
       }
     },
     {
-      "identity": "fseventswrapper",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/Frizlab/FSEventsWrapper",
-      "state": {
-        "revision": "70bbea4b108221fcabfce8dbced8502831c0ae04",
-        "version": "2.1.0"
+      "identity" : "fseventswrapper",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Frizlab/FSEventsWrapper",
+      "state" : {
+        "revision" : "70bbea4b108221fcabfce8dbced8502831c0ae04",
+        "version" : "2.1.0"
       }
     },
     {
-      "identity": "jsonrpc",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/JSONRPC",
-      "state": {
-        "revision": "29987f721374f30e686af40ccffd0b13b14dde1f",
-        "version": "0.9.2"
+      "identity" : "jsonrpc",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/JSONRPC",
+      "state" : {
+        "revision" : "29987f721374f30e686af40ccffd0b13b14dde1f",
+        "version" : "0.9.2"
       }
     },
     {
-      "identity": "languageclient",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/LanguageClient",
-      "state": {
-        "revision": "4f28cc3cad7512470275f65ca2048359553a86f5",
-        "version": "0.8.2"
+      "identity" : "languageclient",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/LanguageClient",
+      "state" : {
+        "revision" : "4f28cc3cad7512470275f65ca2048359553a86f5",
+        "version" : "0.8.2"
       }
     },
     {
-      "identity": "languageserverprotocol",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/LanguageServerProtocol",
-      "state": {
-        "revision": "48ab36295c56c6cc5ba783a37a0c1324fef54ff6",
-        "version": "0.14.2"
+      "identity" : "languageserverprotocol",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/LanguageServerProtocol",
+      "state" : {
+        "revision" : "48ab36295c56c6cc5ba783a37a0c1324fef54ff6",
+        "version" : "0.14.2"
       }
     },
     {
-      "identity": "lumichat",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiChat.git",
-      "state": {
-        "revision": "a6f2ad5670d31ff0b6238216786527b802c64468",
-        "version": "1.5.0"
+      "identity" : "lumichat",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiChat.git",
+      "state" : {
+        "revision" : "caf5033eec73a5419875463d00acfe68156e5cdf",
+        "version" : "1.5.1"
       }
     },
     {
-      "identity": "lumifactory",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiFactory.git",
-      "state": {
-        "revision": "86da51fef846f9c78141a6f9c6039aab4a9c8846",
-        "version": "1.7.9"
+      "identity" : "lumifactory",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiFactory.git",
+      "state" : {
+        "revision" : "accfdc90cbc79ad529be092d770190f0fbfb5785",
+        "version" : "1.7.10"
       }
     },
     {
-      "identity": "lumikernel",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKernel.git",
-      "state": {
-        "revision": "de4680d6dc63e335902e01eb04e259073c3a4d7d",
-        "version": "1.1.3"
+      "identity" : "lumikernel",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKernel.git",
+      "state" : {
+        "revision" : "de4680d6dc63e335902e01eb04e259073c3a4d7d",
+        "version" : "1.1.3"
       }
     },
     {
-      "identity": "lumikitagenttool",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitAgentTool.git",
-      "state": {
-        "revision": "fdeddb86a029269bd7943da3ce13c49b4cea65ee",
-        "version": "1.0.6"
+      "identity" : "lumikitagenttool",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitAgentTool.git",
+      "state" : {
+        "revision" : "10ee6b1eb97f6479543bf2d55e02abd4939c7a30",
+        "version" : "1.0.7"
       }
     },
     {
-      "identity": "lumikitdownload",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitDownload.git",
-      "state": {
-        "revision": "49957254f2116b67631c5d60f190a5e9cc766d6f",
-        "version": "1.0.0"
+      "identity" : "lumikitdownload",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitDownload.git",
+      "state" : {
+        "revision" : "49957254f2116b67631c5d60f190a5e9cc766d6f",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumikitkeychain",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitKeychain.git",
-      "state": {
-        "revision": "a30b264c1561c7fd755939b2148f7058c1f2b3d6",
-        "version": "1.0.2"
+      "identity" : "lumikitkeychain",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitKeychain.git",
+      "state" : {
+        "revision" : "a30b264c1561c7fd755939b2148f7058c1f2b3d6",
+        "version" : "1.0.2"
       }
     },
     {
-      "identity": "lumikitllm",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitLLM.git",
-      "state": {
-        "revision": "40abf61e2af7207c796f53a027ead8a0b4761ff8",
-        "version": "1.3.0"
+      "identity" : "lumikitllm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitLLM.git",
+      "state" : {
+        "revision" : "b8581523b34cb5080550787a9fc71d7fc98effae",
+        "version" : "1.2.1"
       }
     },
     {
-      "identity": "lumikitmarkdown",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitMarkdown.git",
-      "state": {
-        "revision": "c7cdccad2759fc887b20cb1c6433c749a440b1c0",
-        "version": "1.0.1"
+      "identity" : "lumikitmarkdown",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitMarkdown.git",
+      "state" : {
+        "revision" : "78b57d475d96f0a681a097dfd151056b1d8a7848",
+        "version" : "1.0.2"
       }
     },
     {
-      "identity": "lumikitmessagelist",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitMessageList.git",
-      "state": {
-        "revision": "183a68544d0668e8e8127aba038383bd39556d2e",
-        "version": "1.0.0"
+      "identity" : "lumikitmessagelist",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitMessageList.git",
+      "state" : {
+        "revision" : "a2f17ba14383545d4011416f74ddc38adf3c6e13",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "lumikittestsupport",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitTestSupport.git",
-      "state": {
-        "revision": "16c05ee1f21c50814abc14922963394accd39648",
-        "version": "1.0.2"
+      "identity" : "lumikittestsupport",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitTestSupport.git",
+      "state" : {
+        "revision" : "16c05ee1f21c50814abc14922963394accd39648",
+        "version" : "1.0.2"
       }
     },
     {
-      "identity": "lumikittreesittergrammars",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiKitTreeSitterGrammars.git",
-      "state": {
-        "revision": "af10f9d192bb02ed574ec55d6d0dd3e177356950",
-        "version": "1.0.0"
+      "identity" : "lumikittreesittergrammars",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitTreeSitterGrammars.git",
+      "state" : {
+        "revision" : "af10f9d192bb02ed574ec55d6d0dd3e177356950",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumilocalization",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiLocalization.git",
-      "state": {
-        "revision": "51d858eddd98e25b240685039960d8796c2aaaac",
-        "version": "1.0.4"
+      "identity" : "lumilocalization",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiLocalization.git",
+      "state" : {
+        "revision" : "51d858eddd98e25b240685039960d8796c2aaaac",
+        "version" : "1.0.4"
       }
     },
     {
-      "identity": "lumilogging",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiLogging.git",
-      "state": {
-        "revision": "8857897d6a12f9f18c3ba0e2a865512838e122ab",
-        "version": "1.0.4"
+      "identity" : "lumilogging",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiLogging.git",
+      "state" : {
+        "revision" : "8857897d6a12f9f18c3ba0e2a865512838e122ab",
+        "version" : "1.0.4"
       }
     },
     {
-      "identity": "lumipluginabout",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginAbout.git",
-      "state": {
-        "revision": "ac24c1df1be7bdcee2e879622a079616a8662730",
-        "version": "3.1.1"
+      "identity" : "lumipluginabout",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginAbout.git",
+      "state" : {
+        "revision" : "7072e57b6de43b80016cde9743d946115de28dc0",
+        "version" : "3.1.2"
       }
     },
     {
-      "identity": "lumipluginconversationlist",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginConversationList.git",
-      "state": {
-        "revision": "50c2023db39d79b6a5d6fd870b4ce5bbfabd8868",
-        "version": "1.0.1"
+      "identity" : "lumipluginconversationlist",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginConversationList.git",
+      "state" : {
+        "revision" : "028a2ba41895ef60b9d7010debafc26e97df184b",
+        "version" : "1.0.2"
       }
     },
     {
-      "identity": "lumipluginconversationnew",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginConversationNew.git",
-      "state": {
-        "revision": "606a990155febb0890125cd9cec2a022ca2fc807",
-        "version": "1.0.0"
+      "identity" : "lumipluginconversationnew",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginConversationNew.git",
+      "state" : {
+        "revision" : "426613825b3ec6b2be591b068d635341d25a37c9",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "lumipluginllmproviderairouter",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderAiRouter.git",
-      "state": {
-        "revision": "d4daeecbb3266d4282daae11aeb1557ecdf5d3b8",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderairouter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderAiRouter.git",
+      "state" : {
+        "revision" : "d4daeecbb3266d4282daae11aeb1557ecdf5d3b8",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovideraliyun",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderAliyun.git",
-      "state": {
-        "revision": "17aea4309ddfd5402d70f722f67131c2edde9e60",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovideraliyun",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderAliyun.git",
+      "state" : {
+        "revision" : "17aea4309ddfd5402d70f722f67131c2edde9e60",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovideranthropic",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderAnthropic.git",
-      "state": {
-        "revision": "4cc688ae4061b86b077866a8d15f37ca8501946c",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovideranthropic",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderAnthropic.git",
+      "state" : {
+        "revision" : "4cc688ae4061b86b077866a8d15f37ca8501946c",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovidercommandcode",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderCommandCode.git",
-      "state": {
-        "revision": "834f8573115d464209aadb39dfa086ac2cf9e7a1",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovidercommandcode",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderCommandCode.git",
+      "state" : {
+        "revision" : "834f8573115d464209aadb39dfa086ac2cf9e7a1",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderdeepseek",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderDeepSeek.git",
-      "state": {
-        "revision": "9ecb9b9ba5b3adc0932f191a6f2d2c937a6cd633",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderdeepseek",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderDeepSeek.git",
+      "state" : {
+        "revision" : "9ecb9b9ba5b3adc0932f191a6f2d2c937a6cd633",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderfeifeimiao",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderFeifeimiao.git",
-      "state": {
-        "revision": "a136bc8fe2b0e98644816b63faf13536323afa95",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderfeifeimiao",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderFeifeimiao.git",
+      "state" : {
+        "revision" : "a136bc8fe2b0e98644816b63faf13536323afa95",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderflymux",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderFlyMux.git",
-      "state": {
-        "revision": "46e8aa7453eccdc0b9760ec454b22cbb7f07672e",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderflymux",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderFlyMux.git",
+      "state" : {
+        "revision" : "46e8aa7453eccdc0b9760ec454b22cbb7f07672e",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderhappycode",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderHappyCode.git",
-      "state": {
-        "revision": "96719632b4e99f10386329b4de399e6e529ea288",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderhappycode",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderHappyCode.git",
+      "state" : {
+        "revision" : "96719632b4e99f10386329b4de399e6e529ea288",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderhyperapi",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderHyperAPI.git",
-      "state": {
-        "revision": "79096bfc3b0b16615b1c032a84841953d8d37fed",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderhyperapi",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderHyperAPI.git",
+      "state" : {
+        "revision" : "79096bfc3b0b16615b1c032a84841953d8d37fed",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderkimicode",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderKimiCode.git",
-      "state": {
-        "revision": "f61df44a1ffbb3016317430d1ef35b6379f711be",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderkimicode",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderKimiCode.git",
+      "state" : {
+        "revision" : "f61df44a1ffbb3016317430d1ef35b6379f711be",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderlpgpt",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderLPgpt.git",
-      "state": {
-        "revision": "6fc8b3089325ad19e843ce7b659ce53affda1ded",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderlpgpt",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderLPgpt.git",
+      "state" : {
+        "revision" : "6fc8b3089325ad19e843ce7b659ce53affda1ded",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovidermegallm",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderMegaLLM.git",
-      "state": {
-        "revision": "4d2e3e98983dcc836cdb7375d20c29f7dbe6565a",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovidermegallm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderMegaLLM.git",
+      "state" : {
+        "revision" : "4d2e3e98983dcc836cdb7375d20c29f7dbe6565a",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderminimax",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderMiniMax.git",
-      "state": {
-        "revision": "3099d6129807104079b462c92a44569f037d9f6b",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderminimax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderMiniMax.git",
+      "state" : {
+        "revision" : "e841d3013d39ddde28f34d28a7a1fd51d9b74dea",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "lumipluginllmprovidermlx",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderMLX.git",
-      "state": {
-        "revision": "97f1f5af6e28888b1d18446615dcf1de09cdc16d",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovidermlx",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderMLX.git",
+      "state" : {
+        "revision" : "97f1f5af6e28888b1d18446615dcf1de09cdc16d",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovideropencode",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderOpenCode.git",
-      "state": {
-        "revision": "03ad80466ff1fc994647c8ab8c2c4469e303d6a7",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovideropencode",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderOpenCode.git",
+      "state" : {
+        "revision" : "03ad80466ff1fc994647c8ab8c2c4469e303d6a7",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovideropenrouter",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderOpenRouter.git",
-      "state": {
-        "revision": "c4790c94c2a09d41c521bc03a1aeaa8b126e0c53",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovideropenrouter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderOpenRouter.git",
+      "state" : {
+        "revision" : "c4790c94c2a09d41c521bc03a1aeaa8b126e0c53",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderstepfun",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderStepFun.git",
-      "state": {
-        "revision": "61a3abfca5c4c6c97562a38644036a3779f93af1",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderstepfun",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderStepFun.git",
+      "state" : {
+        "revision" : "61a3abfca5c4c6c97562a38644036a3779f93af1",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovidersublyx",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderSublyx.git",
-      "state": {
-        "revision": "9048aa3e001845537a421c838412e2b34396d54e",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovidersublyx",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderSublyx.git",
+      "state" : {
+        "revision" : "9048aa3e001845537a421c838412e2b34396d54e",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmprovidertencent",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderTencent.git",
-      "state": {
-        "revision": "c2bc9b309f6d85db4e54b89723f5500802366c42",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmprovidertencent",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderTencent.git",
+      "state" : {
+        "revision" : "c2bc9b309f6d85db4e54b89723f5500802366c42",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderxiaomi",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderXiaomi.git",
-      "state": {
-        "revision": "8b7979fac7848af0cab7e79741b2331c2c584506",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderxiaomi",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderXiaomi.git",
+      "state" : {
+        "revision" : "8b7979fac7848af0cab7e79741b2331c2c584506",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderxybbz",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderXybbz.git",
-      "state": {
-        "revision": "ae446bc5f0ec7716500a838fcb981ebefdc665ba",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderxybbz",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderXybbz.git",
+      "state" : {
+        "revision" : "ae446bc5f0ec7716500a838fcb981ebefdc665ba",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginllmproviderzhipu",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginLLMProviderZhipu.git",
-      "state": {
-        "revision": "098266ba024d15ed36db928538aa355fea2a6dcc",
-        "version": "1.0.0"
+      "identity" : "lumipluginllmproviderzhipu",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginLLMProviderZhipu.git",
+      "state" : {
+        "revision" : "098266ba024d15ed36db928538aa355fea2a6dcc",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumipluginrootview",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginRootView.git",
-      "state": {
-        "revision": "0ba6292be388cea101f36116bca109475061650c",
-        "version": "1.3.4"
+      "identity" : "lumipluginrootview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginRootView.git",
+      "state" : {
+        "revision" : "c91d04e286c0ad67b5629f0cefa7af13e97b7f16",
+        "version" : "1.3.5"
       }
     },
     {
-      "identity": "lumipluginsettinggeneral",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginSettingGeneral.git",
-      "state": {
-        "revision": "4a0f1987a988ac6b8d244416ebb8fc0839e1b65a",
-        "version": "1.4.0"
+      "identity" : "lumipluginsettinggeneral",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginSettingGeneral.git",
+      "state" : {
+        "revision" : "8f7bafd2cc567b5d659c352ee37d1dc610886118",
+        "version" : "1.4.1"
       }
     },
     {
-      "identity": "lumipluginsettingview",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginSettingView.git",
-      "state": {
-        "revision": "bfa9bc9837af063f322975762879c1d6b9cbb19e",
-        "version": "1.0.6"
+      "identity" : "lumipluginsettingview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginSettingView.git",
+      "state" : {
+        "revision" : "7f5b8143a0056fefd0d0fb6e47e940be844b764f",
+        "version" : "1.0.7"
       }
     },
     {
-      "identity": "lumipluginthememanager",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginThemeManager.git",
-      "state": {
-        "revision": "6339ccabc5479e010c0e2ee62f95612f2d1c45b8",
-        "version": "1.0.4"
+      "identity" : "lumipluginthememanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginThemeManager.git",
+      "state" : {
+        "revision" : "e9e6e6121ddfa315e97ad06bcf30ac479cd9a6b5",
+        "version" : "1.0.5"
       }
     },
     {
-      "identity": "lumipluginthemepack",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiPluginThemePack.git",
-      "state": {
-        "revision": "64324522d86450ce34b6a63374840354533b1df5",
-        "version": "1.2.4"
+      "identity" : "lumipluginthemepack",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginThemePack.git",
+      "state" : {
+        "revision" : "a5bb980c35c76e622fc484e1268712c1fb89882c",
+        "version" : "1.2.5"
       }
     },
     {
-      "identity": "lumiprovideragentloop",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderAgentLoop.git",
-      "state": {
-        "revision": "9f0788db42c60bdd938672b75decc801c462c46a",
-        "version": "1.0.1"
+      "identity" : "lumiprovideragentloop",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderAgentLoop.git",
+      "state" : {
+        "revision" : "9f0788db42c60bdd938672b75decc801c462c46a",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "lumiproviderconversationinputblock",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git",
-      "state": {
-        "revision": "0b056646eaa92e6ef720631a5f898ce9fc4f3cb7",
-        "version": "1.0.0"
+      "identity" : "lumiproviderconversationinputblock",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git",
+      "state" : {
+        "revision" : "0b056646eaa92e6ef720631a5f898ce9fc4f3cb7",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiproviderconversationstate",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderConversationState.git",
-      "state": {
-        "revision": "56e97bff34ecf74ac483bb58902742112dafbcbd",
-        "version": "1.0.0"
+      "identity" : "lumiproviderconversationstate",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderConversationState.git",
+      "state" : {
+        "revision" : "56e97bff34ecf74ac483bb58902742112dafbcbd",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiproviderlifecyclehooks",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git",
-      "state": {
-        "revision": "f1c4fdc46a8879e0ae51f4c688cd9eb96dd7fdef",
-        "version": "1.0.0"
+      "identity" : "lumiproviderlifecyclehooks",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git",
+      "state" : {
+        "revision" : "f1c4fdc46a8879e0ae51f4c688cd9eb96dd7fdef",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiproviderllmcontext",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderLLMContext.git",
-      "state": {
-        "revision": "f7172a4594cb509a235fb62bcdcf59aadf0c7086",
-        "version": "1.0.0"
+      "identity" : "lumiproviderllmcontext",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderLLMContext.git",
+      "state" : {
+        "revision" : "f7172a4594cb509a235fb62bcdcf59aadf0c7086",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiproviderllmmanager",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderLLMManager.git",
-      "state": {
-        "revision": "0ee6924f1b4cc0ceb746772790f70f1d30a5c19a",
-        "version": "1.0.0"
+      "identity" : "lumiproviderllmmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderLLMManager.git",
+      "state" : {
+        "revision" : "0ee6924f1b4cc0ceb746772790f70f1d30a5c19a",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiprovidermessage",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderMessage.git",
-      "state": {
-        "revision": "33ce488c2ecd8117e59b2f0f03c02146d7131ebf",
-        "version": "1.0.2"
+      "identity" : "lumiprovidermessage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderMessage.git",
+      "state" : {
+        "revision" : "33ce488c2ecd8117e59b2f0f03c02146d7131ebf",
+        "version" : "1.0.2"
       }
     },
     {
-      "identity": "lumiprovidermessagerendering",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderMessageRendering.git",
-      "state": {
-        "revision": "3feef71130c0458788948a5d2eddc2080ac8affb",
-        "version": "1.0.0"
+      "identity" : "lumiprovidermessagerendering",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderMessageRendering.git",
+      "state" : {
+        "revision" : "3feef71130c0458788948a5d2eddc2080ac8affb",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiprovidermessagesender",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderMessageSender.git",
-      "state": {
-        "revision": "1224bfcdb4c856ea31a70068504c276c2e4e264b",
-        "version": "1.0.1"
+      "identity" : "lumiprovidermessagesender",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderMessageSender.git",
+      "state" : {
+        "revision" : "1224bfcdb4c856ea31a70068504c276c2e4e264b",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "lumiprovidermessagestreaming",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git",
-      "state": {
-        "revision": "29b1bda796428b81369b9006e386457ae299b142",
-        "version": "1.0.0"
+      "identity" : "lumiprovidermessagestreaming",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git",
+      "state" : {
+        "revision" : "29b1bda796428b81369b9006e386457ae299b142",
+        "version" : "1.0.0"
       }
     },
     {
-      "identity": "lumiproviderpromptsuggestionexecutor",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderPromptSuggestionExecutor.git",
-      "state": {
-        "revision": "0bf1b84bf26a360a510a7a365ddaefb18b3cbf6a",
-        "version": "1.0.0"
+      "identity" : "lumiproviderpromptsuggestionexecutor",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderPromptSuggestionExecutor.git",
+      "state" : {
+        "revision" : "c593f8ba258338801d42843b90ad5c6f2576fc4d",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "lumiproviders",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviders.git",
-      "state": {
-        "revision": "b230300f8d1098454fcad74851110370a684203b",
-        "version": "1.28.3"
+      "identity" : "lumiproviders",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviders.git",
+      "state" : {
+        "revision" : "6f925154206ac54eeb2960e78ab5ff560458855a",
+        "version" : "1.28.4"
       }
     },
     {
-      "identity": "lumiprovidertoolmanager",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiProviderToolManager.git",
-      "state": {
-        "revision": "dbe3c018888904fd83252a5831e55fe98655ffc2",
-        "version": "1.0.5"
+      "identity" : "lumiprovidertoolmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviderToolManager.git",
+      "state" : {
+        "revision" : "dbe3c018888904fd83252a5831e55fe98655ffc2",
+        "version" : "1.0.5"
       }
     },
     {
-      "identity": "lumisettings",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiSettings.git",
-      "state": {
-        "revision": "f57e4b8a801d5ebbac939a191d1e0e4d27c39dd5",
-        "version": "1.1.3"
+      "identity" : "lumisettings",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiSettings.git",
+      "state" : {
+        "revision" : "f57e4b8a801d5ebbac939a191d1e0e4d27c39dd5",
+        "version" : "1.1.3"
       }
     },
     {
-      "identity": "lumithemepack",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiThemePack.git",
-      "state": {
-        "revision": "0f70911f9222c5ef6bc73802833aac6843196c64",
-        "version": "1.1.1"
+      "identity" : "lumithemepack",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiThemePack.git",
+      "state" : {
+        "revision" : "af90b8bea11dfa7dce28a2775b6864363210f1da",
+        "version" : "1.2.1"
       }
     },
     {
-      "identity": "lumiui",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/lumi-softworks/LumiUI.git",
-      "state": {
-        "revision": "6e187bcc2d36c5f98f2c498e79e49562ed351191",
-        "version": "1.19.3"
+      "identity" : "lumiui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiUI.git",
+      "state" : {
+        "revision" : "a6189c4512cc9cd99a5f077a112302a4011bbdb6",
+        "version" : "1.19.4"
       }
     },
     {
-      "identity": "magicalert",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/nookery/MagicAlert.git",
-      "state": {
-        "revision": "c01ea99ac87530ecc804f082c9311d884bc53418",
-        "version": "1.0.1"
+      "identity" : "magicalert",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/nookery/MagicAlert.git",
+      "state" : {
+        "revision" : "c01ea99ac87530ecc804f082c9311d884bc53418",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "mlx-swift",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ml-explore/mlx-swift",
-      "state": {
-        "revision": "19601207e9a0de51e03ee6ec0c3c5f3784275075",
-        "version": "0.32.3"
+      "identity" : "mlx-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ml-explore/mlx-swift",
+      "state" : {
+        "revision" : "19601207e9a0de51e03ee6ec0c3c5f3784275075",
+        "version" : "0.32.3"
       }
     },
     {
-      "identity": "mlx-swift-lm",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ml-explore/mlx-swift-lm.git",
-      "state": {
-        "revision": "3b339ad6e3b3f44c8121ecff5131c7fd55e075e6",
-        "version": "3.32.3"
+      "identity" : "mlx-swift-lm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ml-explore/mlx-swift-lm.git",
+      "state" : {
+        "revision" : "3b339ad6e3b3f44c8121ecff5131c7fd55e075e6",
+        "version" : "3.32.3"
       }
     },
     {
-      "identity": "mysql-nio",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/vapor/mysql-nio",
-      "state": {
-        "revision": "3cd7153792ab259a217507b775c14d9ddba3f79f",
-        "version": "1.9.3"
+      "identity" : "mysql-nio",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vapor/mysql-nio",
+      "state" : {
+        "revision" : "3cd7153792ab259a217507b775c14d9ddba3f79f",
+        "version" : "1.9.3"
       }
     },
     {
-      "identity": "postgres-nio",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/vapor/postgres-nio",
-      "state": {
-        "revision": "c7320acff7ba4034d8eb7acac2daf200855996d3",
-        "version": "1.33.3"
+      "identity" : "postgres-nio",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vapor/postgres-nio",
+      "state" : {
+        "revision" : "c7320acff7ba4034d8eb7acac2daf200855996d3",
+        "version" : "1.33.3"
       }
     },
     {
-      "identity": "processenv",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/ProcessEnv",
-      "state": {
-        "revision": "552f611479a4f28243a1ef2a7376a216d6899f42",
-        "version": "1.0.1"
+      "identity" : "processenv",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/ProcessEnv",
+      "state" : {
+        "revision" : "552f611479a4f28243a1ef2a7376a216d6899f42",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "queue",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/mattmassicotte/Queue",
-      "state": {
-        "revision": "38826d0b8838ce5edcdafa1ffb2f507693d5abcb",
-        "version": "0.2.2"
+      "identity" : "queue",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mattmassicotte/Queue",
+      "state" : {
+        "revision" : "38826d0b8838ce5edcdafa1ffb2f507693d5abcb",
+        "version" : "0.2.2"
       }
     },
     {
-      "identity": "rearrange",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/Rearrange",
-      "state": {
-        "revision": "4de8be41dba304192e87dc0a11e0aa39e72aa2e8",
-        "version": "2.1.1"
+      "identity" : "rearrange",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/Rearrange",
+      "state" : {
+        "revision" : "4de8be41dba304192e87dc0a11e0aa39e72aa2e8",
+        "version" : "2.1.1"
       }
     },
     {
-      "identity": "semaphore",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/groue/Semaphore",
-      "state": {
-        "revision": "2543679282aa6f6c8ecf2138acd613ed20790bc2",
-        "version": "0.1.0"
+      "identity" : "semaphore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/groue/Semaphore",
+      "state" : {
+        "revision" : "2543679282aa6f6c8ecf2138acd613ed20790bc2",
+        "version" : "0.1.0"
       }
     },
     {
-      "identity": "sparkle",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/sparkle-project/Sparkle",
-      "state": {
-        "revision": "ab7d71291238df6e0492143b120c9b696a35f603",
-        "version": "2.10.1"
+      "identity" : "sparkle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sparkle-project/Sparkle",
+      "state" : {
+        "revision" : "ab7d71291238df6e0492143b120c9b696a35f603",
+        "version" : "2.10.1"
       }
     },
     {
-      "identity": "swift-algorithms",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-algorithms.git",
-      "state": {
-        "revision": "87e50f483c54e6efd60e885f7f5aa946cee68023",
-        "version": "1.2.1"
+      "identity" : "swift-algorithms",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-algorithms.git",
+      "state" : {
+        "revision" : "87e50f483c54e6efd60e885f7f5aa946cee68023",
+        "version" : "1.2.1"
       }
     },
     {
-      "identity": "swift-asn1",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-asn1.git",
-      "state": {
-        "revision": "97fd57437fc94cfa6b62f2b8f84c50f433534e17",
-        "version": "1.7.5"
+      "identity" : "swift-asn1",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-asn1.git",
+      "state" : {
+        "revision" : "97fd57437fc94cfa6b62f2b8f84c50f433534e17",
+        "version" : "1.7.5"
       }
     },
     {
-      "identity": "swift-async-algorithms",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-async-algorithms.git",
-      "state": {
-        "revision": "13713a4ffdee8abd929f92568ee9462a46ae26e0",
-        "version": "1.1.7"
+      "identity" : "swift-async-algorithms",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-async-algorithms.git",
+      "state" : {
+        "revision" : "13713a4ffdee8abd929f92568ee9462a46ae26e0",
+        "version" : "1.1.7"
       }
     },
     {
-      "identity": "swift-atomics",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-atomics.git",
-      "state": {
-        "revision": "0442cb5a3f98ab802acb777929fdb446bda11a34",
-        "version": "1.3.1"
+      "identity" : "swift-atomics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-atomics.git",
+      "state" : {
+        "revision" : "0442cb5a3f98ab802acb777929fdb446bda11a34",
+        "version" : "1.3.1"
       }
     },
     {
-      "identity": "swift-cmark",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/swiftlang/swift-cmark.git",
-      "state": {
-        "revision": "08ddb528923cc1a6527e02b7a1aee9e516ca749a",
-        "version": "0.9.0"
+      "identity" : "swift-cmark",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-cmark.git",
+      "state" : {
+        "revision" : "08ddb528923cc1a6527e02b7a1aee9e516ca749a",
+        "version" : "0.9.0"
       }
     },
     {
-      "identity": "swift-collections",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-collections.git",
-      "state": {
-        "revision": "88754449ab766a739610b660e117762115fabc9c",
-        "version": "1.7.6"
+      "identity" : "swift-collections",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-collections.git",
+      "state" : {
+        "revision" : "88754449ab766a739610b660e117762115fabc9c",
+        "version" : "1.7.6"
       }
     },
     {
-      "identity": "swift-crypto",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-crypto.git",
-      "state": {
-        "revision": "da9d28d69ebe3894b18376c8f2395c2f37b8448f",
-        "version": "4.5.2"
+      "identity" : "swift-crypto",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-crypto.git",
+      "state" : {
+        "revision" : "da9d28d69ebe3894b18376c8f2395c2f37b8448f",
+        "version" : "4.5.2"
       }
     },
     {
-      "identity": "swift-glob",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/davbeck/swift-glob",
-      "state": {
-        "revision": "07ba6f47d903a0b1b59f12ca70d6de9949b975d6",
-        "version": "0.2.0"
+      "identity" : "swift-glob",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/davbeck/swift-glob",
+      "state" : {
+        "revision" : "07ba6f47d903a0b1b59f12ca70d6de9949b975d6",
+        "version" : "0.2.0"
       }
     },
     {
-      "identity": "swift-huggingface",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/huggingface/swift-huggingface.git",
-      "state": {
-        "revision": "84ced3d4fa31b1bc8c74f420d346f690cb6b0f35",
-        "version": "1.0.1"
+      "identity" : "swift-huggingface",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/huggingface/swift-huggingface.git",
+      "state" : {
+        "revision" : "84ced3d4fa31b1bc8c74f420d346f690cb6b0f35",
+        "version" : "1.0.1"
       }
     },
     {
-      "identity": "swift-jinja",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/huggingface/swift-jinja.git",
-      "state": {
-        "revision": "3104efda56131c37dda52e9142f02cc2425c02e6",
-        "version": "3.2.1"
+      "identity" : "swift-jinja",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/huggingface/swift-jinja.git",
+      "state" : {
+        "revision" : "3104efda56131c37dda52e9142f02cc2425c02e6",
+        "version" : "3.2.1"
       }
     },
     {
-      "identity": "swift-log",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-log.git",
-      "state": {
-        "revision": "c7413d967b97aae67c46452bf7645bdb7b200e8e",
-        "version": "1.17.2"
+      "identity" : "swift-log",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-log.git",
+      "state" : {
+        "revision" : "c7413d967b97aae67c46452bf7645bdb7b200e8e",
+        "version" : "1.17.2"
       }
     },
     {
-      "identity": "swift-markdown",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/swiftlang/swift-markdown.git",
-      "state": {
-        "revision": "25cb61d3482054b09ae76ca4f281b1bfe7fe5a43",
-        "version": "0.9.0"
+      "identity" : "swift-markdown",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-markdown.git",
+      "state" : {
+        "revision" : "25cb61d3482054b09ae76ca4f281b1bfe7fe5a43",
+        "version" : "0.9.0"
       }
     },
     {
-      "identity": "swift-metrics",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-metrics.git",
-      "state": {
-        "revision": "5da0b6ea2a89dcce222eec559289e298d357d0a5",
-        "version": "2.13.1"
+      "identity" : "swift-metrics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-metrics.git",
+      "state" : {
+        "revision" : "5da0b6ea2a89dcce222eec559289e298d357d0a5",
+        "version" : "2.13.1"
       }
     },
     {
-      "identity": "swift-nio",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-nio.git",
-      "state": {
-        "revision": "b003027fc38b649a43e9aad77c3d4e4a2c5b6997",
-        "version": "2.105.2"
+      "identity" : "swift-nio",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-nio.git",
+      "state" : {
+        "revision" : "b003027fc38b649a43e9aad77c3d4e4a2c5b6997",
+        "version" : "2.105.2"
       }
     },
     {
-      "identity": "swift-nio-ssl",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-nio-ssl.git",
-      "state": {
-        "revision": "2a439aff650ba63077cf7bed86677c739f76d782",
-        "version": "2.37.7"
+      "identity" : "swift-nio-ssl",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-nio-ssl.git",
+      "state" : {
+        "revision" : "2a439aff650ba63077cf7bed86677c739f76d782",
+        "version" : "2.37.7"
       }
     },
     {
-      "identity": "swift-nio-transport-services",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-nio-transport-services.git",
-      "state": {
-        "revision": "67787bb645a5e67d2edcdfbe48a216cc549222d5",
-        "version": "1.28.0"
+      "identity" : "swift-nio-transport-services",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-nio-transport-services.git",
+      "state" : {
+        "revision" : "67787bb645a5e67d2edcdfbe48a216cc549222d5",
+        "version" : "1.28.0"
       }
     },
     {
-      "identity": "swift-numerics",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-numerics",
-      "state": {
-        "revision": "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
-        "version": "1.1.1"
+      "identity" : "swift-numerics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-numerics",
+      "state" : {
+        "revision" : "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+        "version" : "1.1.1"
       }
     },
     {
-      "identity": "swift-service-lifecycle",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/swift-server/swift-service-lifecycle.git",
-      "state": {
-        "revision": "a18ee16b8039866fd919bdb4e8e906882d4ecc75",
-        "version": "2.13.0"
+      "identity" : "swift-service-lifecycle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-server/swift-service-lifecycle.git",
+      "state" : {
+        "revision" : "a18ee16b8039866fd919bdb4e8e906882d4ecc75",
+        "version" : "2.13.0"
       }
     },
     {
-      "identity": "swift-syntax",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/swiftlang/swift-syntax.git",
-      "state": {
-        "revision": "79e4b74a295b6eb74a8b585e3a39d29e70c1dbd1",
-        "version": "603.0.2"
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax.git",
+      "state" : {
+        "revision" : "79e4b74a295b6eb74a8b585e3a39d29e70c1dbd1",
+        "version" : "603.0.2"
       }
     },
     {
-      "identity": "swift-system",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/apple/swift-system.git",
-      "state": {
-        "revision": "640e5755b5826f4437eaeedd366fd776737db62c",
-        "version": "1.9.0"
+      "identity" : "swift-system",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-system.git",
+      "state" : {
+        "revision" : "640e5755b5826f4437eaeedd366fd776737db62c",
+        "version" : "1.9.0"
       }
     },
     {
-      "identity": "swift-transformers",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/huggingface/swift-transformers.git",
-      "state": {
-        "revision": "402a8a1105f52038b0949d9596981fc9e32bed17",
-        "version": "1.4.0"
+      "identity" : "swift-transformers",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/huggingface/swift-transformers.git",
+      "state" : {
+        "revision" : "402a8a1105f52038b0949d9596981fc9e32bed17",
+        "version" : "1.4.0"
       }
     },
     {
-      "identity": "swifttreesitter",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/SwiftTreeSitter.git",
-      "state": {
-        "revision": "08ef81eb8620617b55b08868126707ad72bf754f",
-        "version": "0.25.0"
+      "identity" : "swifttreesitter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/SwiftTreeSitter.git",
+      "state" : {
+        "revision" : "08ef81eb8620617b55b08868126707ad72bf754f",
+        "version" : "0.25.0"
       }
     },
     {
-      "identity": "textformation",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/TextFormation",
-      "state": {
-        "revision": "b1ce9a14bd86042bba4de62236028dc4ce9db6a1",
-        "version": "0.9.0"
+      "identity" : "textformation",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/TextFormation",
+      "state" : {
+        "revision" : "b1ce9a14bd86042bba4de62236028dc4ce9db6a1",
+        "version" : "0.9.0"
       }
     },
     {
-      "identity": "textstory",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ChimeHQ/TextStory",
-      "state": {
-        "revision": "a52db1a2eca74d37c8c19bf3165416941632ed45",
-        "version": "0.9.2"
+      "identity" : "textstory",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChimeHQ/TextStory",
+      "state" : {
+        "revision" : "a52db1a2eca74d37c8c19bf3165416941632ed45",
+        "version" : "0.9.2"
       }
     },
     {
-      "identity": "tree-sitter",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/tree-sitter/tree-sitter",
-      "state": {
-        "revision": "da6fe9beb4f7f67beb75914ca8e0d48ae48d6406",
-        "version": "0.25.10"
+      "identity" : "tree-sitter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter/tree-sitter",
+      "state" : {
+        "revision" : "da6fe9beb4f7f67beb75914ca8e0d48ae48d6406",
+        "version" : "0.25.10"
       }
     },
     {
-      "identity": "tree-sitter-bash",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/tree-sitter/tree-sitter-bash.git",
-      "state": {
-        "revision": "a06c2e4415e9bc0346c6b86d401879ffb44058f7",
-        "version": "0.25.1"
+      "identity" : "tree-sitter-bash",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter/tree-sitter-bash.git",
+      "state" : {
+        "revision" : "a06c2e4415e9bc0346c6b86d401879ffb44058f7",
+        "version" : "0.25.1"
       }
     },
     {
-      "identity": "tree-sitter-json",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/tree-sitter/tree-sitter-json.git",
-      "state": {
-        "revision": "ee35a6ebefcef0c5c416c0d1ccec7370cfca5a24",
-        "version": "0.24.8"
+      "identity" : "tree-sitter-json",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter/tree-sitter-json.git",
+      "state" : {
+        "revision" : "ee35a6ebefcef0c5c416c0d1ccec7370cfca5a24",
+        "version" : "0.24.8"
       }
     },
     {
-      "identity": "tree-sitter-markdown",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/tree-sitter-grammars/tree-sitter-markdown.git",
-      "state": {
-        "revision": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
-        "version": "0.5.4"
+      "identity" : "tree-sitter-markdown",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter-grammars/tree-sitter-markdown.git",
+      "state" : {
+        "revision" : "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+        "version" : "0.5.4"
       }
     },
     {
-      "identity": "tree-sitter-swift",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/alex-pinkus/tree-sitter-swift.git",
-      "state": {
-        "revision": "31d17fe7e818a2048c808b5c6fdc2dc792f4f5b5",
-        "version": "0.7.3-with-generated-files"
+      "identity" : "tree-sitter-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/alex-pinkus/tree-sitter-swift.git",
+      "state" : {
+        "revision" : "31d17fe7e818a2048c808b5c6fdc2dc792f4f5b5",
+        "version" : "0.7.3-with-generated-files"
       }
     },
     {
-      "identity": "tree-sitter-typescript",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/tree-sitter/tree-sitter-typescript.git",
-      "state": {
-        "revision": "f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
-        "version": "0.23.2"
+      "identity" : "tree-sitter-typescript",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tree-sitter/tree-sitter-typescript.git",
+      "state" : {
+        "revision" : "f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
+        "version" : "0.23.2"
       }
     },
     {
-      "identity": "yyjson",
-      "kind": "remoteSourceControl",
-      "location": "https://github.com/ibireme/yyjson.git",
-      "state": {
-        "revision": "6447536015f3d600f3d65323b10976103b337ca7",
-        "version": "0.13.0"
+      "identity" : "yyjson",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ibireme/yyjson.git",
+      "state" : {
+        "revision" : "6447536015f3d600f3d65323b10976103b337ca7",
+        "version" : "0.13.0"
       }
     }
   ],
-  "version": 3
+  "version" : 3
 }

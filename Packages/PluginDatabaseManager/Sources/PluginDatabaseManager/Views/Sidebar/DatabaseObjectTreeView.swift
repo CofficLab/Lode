@@ -98,12 +98,13 @@ struct DatabaseObjectTreeView: View {
     /// 切换后对象树与查询上下文跟随 ``DatabaseViewModel/activeDatabase``/``DatabaseViewModel/activeSchema``。
     @ViewBuilder
     private func schemaContextBar(_ config: DatabaseConfig) -> some View {
-        HStack(spacing: 6) {
+        let currentDatabase = viewModel.activeDatabase ?? config.database
+        return HStack(spacing: 6) {
             contextMenu(
-                title: viewModel.activeDatabase ?? config.database,
+                title: currentDatabase.isEmpty ? "—" : currentDatabase,
                 systemImage: "cylinder",
                 items: viewModel.availableDatabases,
-                selection: viewModel.activeDatabase ?? config.database
+                selection: currentDatabase
             ) { database in
                 Task { await viewModel.switchDatabase(database) }
             }

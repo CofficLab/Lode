@@ -110,6 +110,11 @@ public struct ClassifiedDatabaseError: Sendable, Equatable {
 /// 最后退回文本特征匹配（覆盖 SQLite errmsg 与已被包装成字符串的错误）。
 public enum DatabaseErrorClassifier {
     public static func classify(_ error: any Error) -> ClassifiedDatabaseError {
+        #if canImport(PostgresNIO)
+        if let pgError = error as? PSQLError {
+            return ClassifiedDatabaseError(category: category(of: pgError), detail: detail(of: pgError))
+        }
+        #endif
         let detail = (error as? LocalizedError)?.errorDescription ?? error.localizedDescription
         return ClassifiedDatabaseError(category: category(of: error), detail: detail)
     }
@@ -216,6 +221,34 @@ public enum DatabaseErrorClassifier {
             return .serverError
         default:
             return .serverError
+        }
+    }
+
+    /// `PSQLError` 不提供本地化描述（桥接成 NSError 后只剩「PSQLError 错误 1」这样的通用文案），
+    /// 所以细节文本自行拼装：优先用服务器返回的原始消息，客户端侧错误按 code 映射成可读说明。
+    static func detail(of error: PSQLError) -> String {
+        detail(of: error.code, serverMessage: error.serverInfo?[.message])
+    }
+
+    static func detail(of code: PSQLError.Code, serverMessage: String?) -> String {
+        if let serverMessage, !serverMessage.isEmpty {
+            return serverMessage
+        }
+        switch code {
+        case .authMechanismRequiresPassword:
+            return "The server requires password authentication, but this connection has no password configured. Add a password and try again."
+        case .unsupportedAuthMechanism:
+            return "The server requested an authentication method that this client does not support."
+        case .saslError:
+            return "Password authentication failed."
+        case .connectionError:
+            return "Could not reach the server. Check the host and port."
+        case .serverClosedConnection, .clientClosedConnection, .uncleanShutdown:
+            return "The connection was closed before the operation completed."
+        case .queryCancelled:
+            return "The query was cancelled."
+        default:
+            return "PostgreSQL reported an error (\(code))."
         }
     }
     #endif

@@ -30,7 +30,6 @@ public enum ConnectionColor: String, CaseIterable, Sendable {
 public extension DatabaseConfig {
     private static let groupKey = "group"
     private static let colorKey = "color"
-    private static let startupSQLKey = "startupSQL"
 
     /// 连接所属分组名（侧边栏据此分区）。未设置或全空白时返回 nil（视为未分组）。
     var group: String? {
@@ -69,28 +68,6 @@ public extension DatabaseConfig {
             opts.removeValue(forKey: Self.colorKey)
         } else {
             opts[Self.colorKey] = color.rawValue
-        }
-        copy.options = opts.isEmpty ? nil : opts
-        return copy
-    }
-
-    /// 连接级 startup SQL：每次连接成功后自动执行的会话引导脚本（可多语句）。
-    /// 未设置或全空白时返回 nil。外层空白被 trim，内部换行/分号原样保留。
-    var startupSQL: String? {
-        guard let raw = options?[Self.startupSQLKey]?.trimmingCharacters(in: .whitespacesAndNewlines),
-              !raw.isEmpty else { return nil }
-        return raw
-    }
-
-    /// 返回一份应用了新 startup SQL 的副本（nil 或全空白移除该键）。
-    func withStartupSQL(_ sql: String?) -> DatabaseConfig {
-        var copy = self
-        var opts = copy.options ?? [:]
-        let trimmed = sql?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
-        if trimmed.isEmpty {
-            opts.removeValue(forKey: Self.startupSQLKey)
-        } else {
-            opts[Self.startupSQLKey] = trimmed
         }
         copy.options = opts.isEmpty ? nil : opts
         return copy

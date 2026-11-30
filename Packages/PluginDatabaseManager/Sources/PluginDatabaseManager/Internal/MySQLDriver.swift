@@ -17,13 +17,11 @@ public final class MySQLDriver: DatabaseDriver, Sendable {
             throw DatabaseError.invalidConfiguration("MySQL 需要有效的主机地址")
         }
         let port = try config.validatedNetworkPort(serviceName: "MySQL")
-        guard !config.database.isEmpty else {
-            throw DatabaseError.invalidConfiguration("MySQL 需要指定数据库名")
-        }
         guard let user = config.username, !user.isEmpty else {
             throw DatabaseError.invalidConfiguration("MySQL 需要用户名")
         }
 
+        // MySQL 协议允许不带默认库连接（空串）；连上后由库切换器选择要用的库。
         return try await MySQLConnection(
             host: host,
             port: port,

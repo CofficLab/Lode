@@ -24,7 +24,6 @@ struct ConnectionImportTests {
                 "DatabaseHost": "db.example.com", "DatabasePort": "5433",
                 "DatabaseName": "app", "DatabaseUser": "alice",
                 "Enviroment": "production", "statusColor": "#DAEBC2",
-                "StartupCommands": "SET search_path TO app",
             ],
             [
                 "ConnectionName": "Local MySQL", "Driver": "MySQL",
@@ -47,7 +46,6 @@ struct ConnectionImportTests {
         #expect(pg.port == 5433)
         #expect(pg.group == "production")
         #expect(pg.connectionColor == .green)
-        #expect(pg.startupSQL == "SET search_path TO app")
     }
 
     @Test func tablePlusSQLiteUsesDatabasePath() throws {

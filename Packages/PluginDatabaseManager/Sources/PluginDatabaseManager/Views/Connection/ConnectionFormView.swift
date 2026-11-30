@@ -29,7 +29,6 @@ struct ConnectionFormView: View {
     @State private var safeMode: ConnectionSafeMode = .off
     @State private var group = ""
     @State private var color: ConnectionColor = .none
-    @State private var startupSQL = ""
     @State private var passwordSourceKind: PasswordSourceKind = .keychain
     @State private var passwordFilePath = ""
     @State private var passwordVariableName = ""
@@ -59,94 +58,176 @@ struct ConnectionFormView: View {
     }
 
     var body: some View {
-        VStack(spacing: 20) {
-            Text(title)
-                .font(.appTitle)
-                .foregroundColor(theme.textPrimary)
-
+        VStack(spacing: 0) {
+            header
+            AppDivider()
             ScrollView {
-                AppCard {
-                    VStack(alignment: .leading, spacing: 8) {
-                        GlassTextField(title: pluginLocalization.string("Connection Name"), text: $name, placeholder: pluginLocalization.string("My Database"))
-                            .accessibilityIdentifier("database.connection.name")
-
-                        HStack {
-                            Text(pluginLocalization.string("Database Type"))
-                                .foregroundColor(theme.textSecondary)
-                            Spacer()
-                            Picker("", selection: $type) {
-                                ForEach(DatabaseType.allCases, id: \.self) { t in
-                                    Text(t.rawValue).tag(t)
-                                }
-                            }
-                            .pickerStyle(.menu)
-                            .frame(width: 160)
-                            .disabled(editing != nil)  // 编辑模式下不切换类型，避免配置语义错乱
-                        }
-
-                        if type == .sqlite {
-                            GlassTextField(title: pluginLocalization.string("Database Path"), text: $sqlitePath, placeholder: "/path/to/db.sqlite")
-                                .accessibilityIdentifier("database.connection.sqlite-path")
-                        } else {
-                            GlassTextField(title: pluginLocalization.string("Host"), text: $host, placeholder: "127.0.0.1")
-                            GlassTextField(title: pluginLocalization.string("Port"), text: $portText, placeholder: "\(type.defaultPort ?? 0)")
-                            GlassTextField(title: pluginLocalization.string("Database"), text: $database, placeholder: databasePlaceholder)
-                            GlassTextField(title: pluginLocalization.string("Username"), text: $username, placeholder: type == .redis ? "default" : "user")
-                            passwordSourceSection
-
-                            if type.capabilities.supportsSSL {
-                                sslPicker
-                                if sslOption != .disable {
-                                    tlsCertFields
-                                }
-                            }
-                            if type.capabilities.supportsSSH {
-                                sshSection
-                            }
-                        }
-
-                        safeModePicker
-                        agentAccessRow
-                        organizationSection
-                        startupSQLSection
+                VStack(alignment: .leading, spacing: 14) {
+                    connectionSection
+                    if type != .sqlite {
+                        securitySection
                     }
+                    optionsSection
                 }
+                .padding(16)
+                .frame(maxWidth: .infinity, alignment: .topLeading)
             }
-
-            HStack {
-                AppButton(pluginLocalization.string("Cancel"), style: .ghost, fillsWidth: true, action: { isPresented = false })
-                    .accessibilityIdentifier("database.connection.cancel")
-                AppButton(isTesting ? pluginLocalization.string("Testing…") : pluginLocalization.string("Test Connection"), style: .secondary, fillsWidth: true, action: testConnection)
-                    .disabled(!canTestConnection() || isTesting)
-                    .accessibilityIdentifier("database.connection.test")
-                AppButton(saveLabel, style: .primary, fillsWidth: true, action: save)
-                    .disabled(!isValid())
-                    .accessibilityIdentifier("database.connection.save")
-            }
-
             if let msg = testMessage {
-                HStack {
-                    Image(systemName: testSuccess ? "checkmark.circle" : "xmark.octagon")
-                        .foregroundColor(testSuccess ? theme.success : theme.error)
-                    Text(msg)
-                        .foregroundColor(testSuccess ? theme.success : theme.error)
-                    if isTesting {
-                        Spacer()
-                        ProgressView().scaleEffect(0.5)
-                    }
-                }
+                statusRow(msg)
+                    .padding(.horizontal, 16)
+                    .padding(.bottom, 8)
             }
+            AppDivider()
+            footer
         }
-        .padding()
-        // 固定面板高度：字段区 ScrollView 吸收剩余空间，标题与操作按钮始终可见，
-        // 避免字段全展开时理想高度超出窗口被裁切（与 ConnectionImportSheet 的定高做法一致）。
-        .frame(width: 400, height: 620)
+        // 固定面板高度：字段区 ScrollView 吸收剩余空间，标题与操作按钮始终可见。
+        .frame(width: 460, height: 680)
+        .appSurface(style: .toolbar)
         .onAppear {
             prefill()
             viewModel.isConnectionFormPresented = true
         }
         .onDisappear { viewModel.isConnectionFormPresented = false }
         .modifier(PasswordSourceGates(viewModel: viewModel, isActive: true))
+    }
+
+    // MARK: - Chrome
+
+    private var header: some View {
+        HStack(spacing: 8) {
+            Image(systemName: "cylinder.split.1x2")
+                .foregroundStyle(theme.primary)
+            Text(title)
+                .font(.appBodyEmphasized)
+                .foregroundColor(theme.textPrimary)
+            Spacer()
+            AppButton(pluginLocalization.string("Close"), style: .ghost, size: .small) { isPresented = false }
+        }
+        .padding(.horizontal, 16)
+        .frame(height: 48)
+    }
+
+    private var footer: some View {
+        HStack(spacing: 10) {
+            // 按钮禁用时把第一条校验错误显示出来，避免用户面对灰掉的按钮不知缺什么。
+            if let hint = validationMessage() {
+                Text(hint)
+                    .font(.appCaption)
+                    .foregroundColor(theme.textTertiary)
+                    .lineLimit(1)
+                    .truncationMode(.tail)
+                    .help(hint)
+            }
+            Spacer(minLength: 8)
+            AppButton(pluginLocalization.string("Cancel"), style: .secondary, size: .small) { isPresented = false }
+                .keyboardShortcut(.cancelAction)
+                .accessibilityIdentifier("database.connection.cancel")
+            AppButton(
+                isTesting ? pluginLocalization.string("Testing…") : pluginLocalization.string("Test Connection"),
+                style: .secondary,
+                size: .small,
+                action: testConnection
+            )
+            .disabled(!canTestConnection() || isTesting)
+            .accessibilityIdentifier("database.connection.test")
+            AppButton(saveLabel, style: .primary, size: .small, action: save)
+                .disabled(!isValid())
+                .keyboardShortcut(.defaultAction)
+                .accessibilityIdentifier("database.connection.save")
+        }
+        .padding(.horizontal, 16)
+        .frame(height: 52)
+    }
+
+    private func statusRow(_ message: String) -> some View {
+        HStack(spacing: 6) {
+            Image(systemName: testSuccess ? "checkmark.circle" : "xmark.octagon")
+                .foregroundColor(testSuccess ? theme.success : theme.error)
+            Text(message)
+                .font(.appCaption)
+                .foregroundColor(testSuccess ? theme.success : theme.error)
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+        }
+    }
+
+    // MARK: - Sections
+
+    private var connectionSection: some View {
+        AppCard {
+            VStack(alignment: .leading, spacing: 10) {
+                sectionHeader(pluginLocalization.string("Connection"), systemImage: "server.rack")
+                GlassTextField(title: pluginLocalization.string("Connection Name"), text: $name, placeholder: pluginLocalization.string("My Database"))
+                    .accessibilityIdentifier("database.connection.name")
+                HStack {
+                    Text(pluginLocalization.string("Database Type"))
+                        .font(.appCaption)
+                        .foregroundColor(theme.textSecondary)
+                    Spacer()
+                    Picker("", selection: $type) {
+                        ForEach(DatabaseType.allCases, id: \.self) { t in
+                            Text(t.rawValue).tag(t)
+                        }
+                    }
+                    .pickerStyle(.menu)
+                    .frame(width: 160)
+                    .disabled(editing != nil)  // 编辑模式下不切换类型，避免配置语义错乱
+                }
+
+                if type == .sqlite {
+                    GlassTextField(title: pluginLocalization.string("Database Path"), text: $sqlitePath, placeholder: "/path/to/db.sqlite")
+                        .accessibilityIdentifier("database.connection.sqlite-path")
+                } else {
+                    HStack(alignment: .top, spacing: 10) {
+                        GlassTextField(title: pluginLocalization.string("Host"), text: $host, placeholder: "127.0.0.1")
+                            .frame(maxWidth: .infinity)
+                        GlassTextField(title: pluginLocalization.string("Port"), text: $portText, placeholder: "\(type.defaultPort ?? 0)")
+                            .frame(width: 96)
+                    }
+                    GlassTextField(title: pluginLocalization.string("Database"), text: $database, placeholder: databasePlaceholder)
+                    GlassTextField(title: pluginLocalization.string("Username"), text: $username, placeholder: type == .redis ? "default" : "user")
+                    passwordSourceSection
+                }
+            }
+        }
+    }
+
+    private var securitySection: some View {
+        AppCard {
+            VStack(alignment: .leading, spacing: 10) {
+                sectionHeader(pluginLocalization.string("Security"), systemImage: "lock.shield")
+                if type.capabilities.supportsSSL {
+                    sslPicker
+                    if sslOption != .disable {
+                        tlsCertFields
+                    }
+                }
+                if type.capabilities.supportsSSH {
+                    sshSection
+                }
+            }
+        }
+    }
+
+    private var optionsSection: some View {
+        AppCard {
+            VStack(alignment: .leading, spacing: 10) {
+                sectionHeader(pluginLocalization.string("Options"), systemImage: "slider.horizontal.3")
+                safeModePicker
+                agentAccessRow
+                organizationSection
+            }
+        }
+    }
+
+    private func sectionHeader(_ title: String, systemImage: String) -> some View {
+        HStack(spacing: 6) {
+            Image(systemName: systemImage)
+                .foregroundStyle(theme.primary)
+            Text(title)
+                .font(.appBodyEmphasized)
+                .foregroundColor(theme.textPrimary)
+        }
     }
 
     // MARK: - Subviews
@@ -214,6 +295,7 @@ struct ConnectionFormView: View {
 
                 HStack {
                     Text(pluginLocalization.string("Authentication"))
+                        .font(.appCaption)
                         .foregroundColor(theme.textSecondary)
                     Spacer()
                     Picker("", selection: $sshAuthMethod) {
@@ -330,6 +412,7 @@ struct ConnectionFormView: View {
         GlassTextField(title: pluginLocalization.string("Group"), text: $group, placeholder: pluginLocalization.string("Optional, e.g. Production"))
         HStack {
             Text(pluginLocalization.string("Color"))
+                .font(.appCaption)
                 .foregroundColor(theme.textSecondary)
             Spacer()
             Picker("", selection: $color) {
@@ -347,27 +430,6 @@ struct ConnectionFormView: View {
             }
             .pickerStyle(.menu)
             .frame(width: 160)
-        }
-    }
-
-    /// 连接级 startup SQL：每次连接成功后自动执行的会话引导脚本（可多语句）。
-    @ViewBuilder
-    private var startupSQLSection: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(pluginLocalization.string("Startup SQL"))
-                .font(.appCaption)
-                .foregroundColor(theme.textSecondary)
-            Text(pluginLocalization.string("Runs after each successful connection. Failures don't block the connection."))
-                .font(.appMicro)
-                .foregroundColor(theme.textTertiary)
-                .fixedSize(horizontal: false, vertical: true)
-            TextEditor(text: $startupSQL)
-                .font(.appBody)
-                .scrollContentBackground(.hidden)
-                .padding(6)
-                .frame(height: 72)
-                .background(theme.surface, in: .rect(cornerRadius: 8))
-                .overlay(RoundedRectangle(cornerRadius: 8).stroke(theme.appSubtleBorder, lineWidth: 1))
         }
     }
 
@@ -393,7 +455,7 @@ struct ConnectionFormView: View {
     }
 
     private var saveLabel: String {
-        editing == nil ? "Add" : "Save"
+        pluginLocalization.string(editing == nil ? "Add" : "Save")
     }
 
     private var passwordPlaceholder: String {
@@ -446,7 +508,6 @@ struct ConnectionFormView: View {
         safeMode = editing.safeMode
         group = editing.group ?? ""
         color = editing.connectionColor
-        startupSQL = editing.startupSQL ?? ""
         if let source = editing.passwordSource {
             passwordSourceKind = source.kind
             passwordFilePath = source.filePath ?? ""
@@ -474,6 +535,15 @@ struct ConnectionFormView: View {
 
     private func canTestConnection() -> Bool {
         (try? makeConnectionConfig(defaultName: "Test")) != nil
+    }
+
+    private func validationMessage() -> String? {
+        do {
+            _ = try makeConnectionConfig()
+            return nil
+        } catch {
+            return error.localizedDescription
+        }
     }
 
     private func testConnection() {
@@ -576,10 +646,9 @@ struct ConnectionFormView: View {
         }
         // 安全模式适用于所有引擎（off 档移除该键，回退默认）。
         config = config.withSafeMode(safeMode)
-        // 组织选项（分组/颜色/startup SQL）适用于所有引擎；空值移除对应键。
+        // 组织选项（分组/颜色）适用于所有引擎；空值移除对应键。
         config = config.withGroup(group)
         config = config.withConnectionColor(color)
-        config = config.withStartupSQL(startupSQL)
         // 密码来源仅对网络引擎有意义；按来源校验必填字段，默认 Keychain 移除该键。
         if type.capabilities.supportsPasswordSources {
             let source = ConnectionPasswordSource(

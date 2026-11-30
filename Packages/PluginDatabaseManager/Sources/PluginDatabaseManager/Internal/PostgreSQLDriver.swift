@@ -17,23 +17,39 @@ public final class PostgreSQLDriver: DatabaseDriver, Sendable {
             throw DatabaseError.invalidConfiguration("PostgreSQL 需要有效的主机地址")
         }
         let port = try config.validatedNetworkPort(serviceName: "PostgreSQL")
-        guard !config.database.isEmpty else {
-            throw DatabaseError.invalidConfiguration("PostgreSQL 需要指定数据库名")
-        }
         guard let user = config.username, !user.isEmpty else {
             throw DatabaseError.invalidConfiguration("PostgreSQL 需要用户名")
         }
 
-        return try await PGConnection(
-            host: host,
-            port: port,
-            username: user,
-            password: config.password,
-            database: config.database,
-            sslOption: config.sslOption,
-            tlsConfig: config.tlsConfig,
-            connectTimeoutSeconds: config.connectTimeoutSeconds
-        )
+        // PG 握手里 dbname 必填；库名留空时按维护库约定代连。
+        let candidates = Self.databaseCandidates(for: config)
+
+        var lastError: Error?
+        for database in candidates {
+            do {
+                return try await PGConnection(
+                    host: host,
+                    port: port,
+                    username: user,
+                    password: config.password,
+                    database: database,
+                    sslOption: config.sslOption,
+                    tlsConfig: config.tlsConfig,
+                    connectTimeoutSeconds: config.connectTimeoutSeconds
+                )
+            } catch {
+                lastError = error
+            }
+        }
+        throw lastError ?? DatabaseError.invalidConfiguration("PostgreSQL 无法连接默认数据库")
+    }
+
+    /// 库名留空时依次代连的默认库：先 postgres（pgAdmin 等 GUI 工具惯例），
+    /// 再回退与用户名同名的库（libpq/psql 惯例）。显式指定库名时只用它本身。
+    static func databaseCandidates(for config: DatabaseConfig) -> [String] {
+        guard config.database.isEmpty else { return [config.database] }
+        guard let user = config.username, !user.isEmpty, user != "postgres" else { return ["postgres"] }
+        return ["postgres", user]
     }
 }
 

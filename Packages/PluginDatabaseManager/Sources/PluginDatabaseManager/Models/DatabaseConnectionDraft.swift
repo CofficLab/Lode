@@ -5,7 +5,6 @@ enum DatabaseConnectionDraftError: LocalizedError, Equatable {
     case missingSQLitePath
     case missingHost
     case invalidPort
-    case missingDatabase
     case missingUsername
 
     var errorDescription: String? {
@@ -18,8 +17,6 @@ enum DatabaseConnectionDraftError: LocalizedError, Equatable {
             return "Host is required."
         case .invalidPort:
             return "Port must be a number from 1 to 65535."
-        case .missingDatabase:
-            return "Database name is required."
         case .missingUsername:
             return "Username is required."
         }
@@ -75,11 +72,10 @@ struct DatabaseConnectionDraft {
                 password: password.isEmpty ? nil : password
             )
         case .postgresql, .mysql:
+            // 库名可选：留空时驱动代连默认库（PG 走 postgres/同名库回退，MySQL 无默认库），
+            // 连上后由库切换器选择实际要用的库。
             let databaseName = database.trimmingCharacters(in: .whitespacesAndNewlines)
             let user = username.trimmingCharacters(in: .whitespacesAndNewlines)
-            guard !databaseName.isEmpty else {
-                throw DatabaseConnectionDraftError.missingDatabase
-            }
             guard !user.isEmpty else {
                 throw DatabaseConnectionDraftError.missingUsername
             }
