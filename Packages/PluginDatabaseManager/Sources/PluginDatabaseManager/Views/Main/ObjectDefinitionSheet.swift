@@ -54,8 +54,7 @@ struct ObjectDefinitionSheet: View {
     @ViewBuilder
     private var content: some View {
         if live.isLoading {
-            ProgressView()
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            AppLoadingOverlay()
         } else if let errorMessage = live.errorMessage {
             AppErrorBanner(message: LocalizedStringKey(errorMessage))
                 .padding(12)

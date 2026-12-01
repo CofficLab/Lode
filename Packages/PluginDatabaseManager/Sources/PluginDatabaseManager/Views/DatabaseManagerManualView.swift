@@ -100,7 +100,7 @@ struct DatabaseManagerManualView: View {
     /// 「连接 / 表」切换示意:两格相连的分段控件。
     private func segmentedMock() -> some View {
         HStack(spacing: 0) {
-            Rectangle().fill(Color.primary.opacity(0.12)).frame(width: 30, height: 14)
+            Rectangle().fill(theme.textPrimary.opacity(0.12)).frame(width: 30, height: 14)
             Rectangle().fill(Color.clear).frame(width: 30, height: 14)
         }
         .clipShape(RoundedRectangle(cornerRadius: 5, style: .continuous))
@@ -122,7 +122,7 @@ struct DatabaseManagerManualView: View {
         .padding(4)
         .background(
             RoundedRectangle(cornerRadius: 6, style: .continuous)
-                .fill(Color.primary.opacity(0.04))
+                .fill(theme.textPrimary.opacity(0.04))
         )
     }
 
@@ -150,7 +150,7 @@ struct DatabaseManagerManualView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(
             RoundedRectangle(cornerRadius: 6, style: .continuous)
-                .fill(Color.primary.opacity(0.04))
+                .fill(theme.textPrimary.opacity(0.04))
         )
     }
 
@@ -185,7 +185,7 @@ struct DatabaseManagerManualView: View {
     /// 示意图中的占位文字线。
     private func lineMock(width: CGFloat) -> some View {
         RoundedRectangle(cornerRadius: 1)
-            .fill(Color.primary.opacity(0.14))
+            .fill(theme.textPrimary.opacity(0.14))
             .frame(width: width, height: 3)
     }
 

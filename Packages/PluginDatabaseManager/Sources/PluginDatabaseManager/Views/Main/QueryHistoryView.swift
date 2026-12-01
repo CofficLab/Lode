@@ -12,11 +12,11 @@ struct QueryHistoryView: View {
     var body: some View {
         VStack(spacing: 0) {
             header
-            Divider()
+            AppDivider()
             searchField
                 .padding(.horizontal, 10)
                 .padding(.vertical, 6)
-            Divider()
+            AppDivider()
             if viewModel.history.isEmpty {
                 AppEmptyState(
                     icon: "clock.arrow.circlepath",
@@ -42,7 +42,7 @@ struct QueryHistoryView: View {
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-            Divider()
+            AppDivider()
             footer
         }
         .frame(width: 480, height: 520)
@@ -62,41 +62,21 @@ struct QueryHistoryView: View {
     }
 
     private var header: some View {
-        HStack {
-            Text(pluginLocalization.string("Query History"))
-                .font(.appBodyEmphasized)
-                .foregroundColor(theme.textPrimary)
-            Spacer()
+        AppSheetHeader(
+            pluginLocalization.string("Query History"),
+            height: 40
+        ) {
             AppButton(pluginLocalization.string("Close"), style: .ghost, size: .small) {
                 viewModel.showHistory = false
             }
         }
-        .padding(.horizontal, 12)
-        .frame(height: 40)
     }
 
     private var searchField: some View {
-        HStack(spacing: 6) {
-            Image(systemName: "magnifyingglass")
-                .font(.system(size: 11))
-                .foregroundStyle(.secondary)
-            TextField(pluginLocalization.string("Search history"), text: $viewModel.historySearchText)
-                .textFieldStyle(.plain)
-                .font(.appCaption)
-            if !viewModel.historySearchText.isEmpty {
-                Button {
-                    viewModel.historySearchText = ""
-                    Task { await viewModel.loadRecentHistory() }
-                } label: {
-                    Image(systemName: "xmark.circle.fill")
-                        .font(.system(size: 11))
-                        .foregroundStyle(.secondary)
-                }
-                .buttonStyle(.plain)
-            }
-        }
-        .padding(6)
-        .background(theme.appSubtleBorder, in: .rect(cornerRadius: 6))
+        AppSearchBar(
+            text: $viewModel.historySearchText,
+            localizedPlaceholder: pluginLocalization.string("Search history")
+        )
         .onChange(of: viewModel.historySearchText) { new in
             Task { await viewModel.searchHistory(new) }
         }
@@ -119,7 +99,13 @@ struct QueryHistoryView: View {
     }
 
     private var retentionMenu: some View {
-        Menu {
+        AppMenuButton(
+            retentionLabel,
+            systemImage: "clock",
+            showsChevron: false,
+            style: .borderless,
+            help: pluginLocalization.string("Retention")
+        ) {
             Button(pluginLocalization.string("Keep forever")) {
                 Task { await viewModel.setHistoryRetentionDays(0) }
             }
@@ -132,14 +118,7 @@ struct QueryHistoryView: View {
             Button(pluginLocalization.string("90 days")) {
                 Task { await viewModel.setHistoryRetentionDays(90) }
             }
-        } label: {
-            Label(retentionLabel, systemImage: "clock")
-                .font(.appMicro)
-                .foregroundStyle(theme.textSecondary)
         }
-        .menuStyle(.borderlessButton)
-        .fixedSize()
-        .help(pluginLocalization.string("Retention"))
     }
 
     private var retentionLabel: String {

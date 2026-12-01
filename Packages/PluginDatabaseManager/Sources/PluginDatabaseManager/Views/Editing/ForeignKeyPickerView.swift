@@ -43,22 +43,15 @@ struct ForeignKeyPickerView: View {
     // MARK: - Header
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "link")
-                .font(.system(size: 12, weight: .semibold))
-                .foregroundStyle(theme.primary)
-            Text(title)
-                .font(.appBodyEmphasized)
-                .foregroundStyle(theme.textPrimary)
-                .lineLimit(1)
-                .truncationMode(.middle)
-            Spacer()
+        AppSheetHeader(
+            title,
+            systemImage: "link",
+            height: 44
+        ) {
             AppIconButton(systemImage: "xmark", label: pluginLocalization.string("Close"), size: .compact) {
                 dismiss()
             }
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 10)
     }
 
     // MARK: - Content states
@@ -66,13 +59,7 @@ struct ForeignKeyPickerView: View {
     @ViewBuilder
     private var content: some View {
         if isLoading {
-            VStack {
-                Spacer()
-                ProgressView()
-                    .controlSize(.small)
-                Spacer()
-            }
-            .frame(maxWidth: .infinity)
+            AppLoadingOverlay(size: .small)
         } else if let errorText {
             AppErrorBanner(message: LocalizedStringKey(errorText))
                 .padding(12)

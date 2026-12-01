@@ -1594,7 +1594,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiChat.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.5.0;
+				minimumVersion = 1.6.2;
 			};
 		};
 		60F5741837894BD24C6F2372 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderLPgpt" */ = {

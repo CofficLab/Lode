@@ -277,7 +277,7 @@ struct DatabaseSettingsView: View {
                             .foregroundColor(theme.textPrimary)
                         Spacer()
                         Text(shortcut.keys)
-                            .font(.monospaced(.caption)())
+                            .font(.appMonoCaption)
                             .foregroundColor(theme.textSecondary)
                     }
                     .padding(.vertical, 6)

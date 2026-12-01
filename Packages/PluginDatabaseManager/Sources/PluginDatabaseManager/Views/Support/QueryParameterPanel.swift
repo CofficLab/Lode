@@ -38,7 +38,7 @@ struct QueryParameterPanel: View {
         let isNull = viewModel.parameterBindings[name]?.isNull ?? false
         return HStack(spacing: 6) {
             Text(":\(name)")
-                .font(.monospaced(.caption)())
+                .font(.appMonoCaption)
                 .foregroundColor(theme.textSecondary)
                 .frame(width: 120, alignment: .leading)
                 .lineLimit(1)

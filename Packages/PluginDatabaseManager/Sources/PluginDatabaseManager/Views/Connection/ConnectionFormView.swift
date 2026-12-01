@@ -94,17 +94,14 @@ struct ConnectionFormView: View {
     // MARK: - Chrome
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "cylinder.split.1x2")
-                .foregroundStyle(theme.primary)
-            Text(title)
-                .font(.appBodyEmphasized)
-                .foregroundColor(theme.textPrimary)
-            Spacer()
+        AppSheetHeader(
+            title,
+            systemImage: "cylinder.split.1x2",
+            height: 48,
+            horizontalPadding: 16
+        ) {
             AppButton(pluginLocalization.string("Close"), style: .ghost, size: .small) { isPresented = false }
         }
-        .padding(.horizontal, 16)
-        .frame(height: 48)
     }
 
     private var footer: some View {

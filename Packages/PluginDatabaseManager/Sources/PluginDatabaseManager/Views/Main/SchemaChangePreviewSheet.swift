@@ -2,6 +2,7 @@ import LumiUI
 import SwiftUI
 
 struct SchemaChangePreviewSheet: View {
+    @LumiUI.LumiTheme private var theme: any LumiUITheme
     @ObservedObject var viewModel: DatabaseViewModel
     @Binding var isPresented: Bool
 
@@ -10,7 +11,7 @@ struct SchemaChangePreviewSheet: View {
             HStack {
                 VStack(alignment: .leading, spacing: 3) {
                     Text(pluginLocalization.string("Apply Structure Changes"))
-                        .font(.title3.weight(.semibold))
+                        .font(.appTitle)
                     Text(pluginLocalization.string("Review the generated DDL before changing the database."))
                         .font(.appCaption)
                         .foregroundStyle(.secondary)
@@ -23,10 +24,10 @@ struct SchemaChangePreviewSheet: View {
             if viewModel.schemaChangeManager?.hasDestructiveChanges == true {
                 Label(pluginLocalization.string("This change drops data and cannot be undone by Lumi."), systemImage: "exclamationmark.triangle.fill")
                     .font(.appCaption)
-                    .foregroundStyle(.red)
+                    .foregroundStyle(theme.error)
                     .padding(10)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color.red.opacity(0.08))
+                    .background(theme.error.opacity(0.08))
                     .clipShape(RoundedRectangle(cornerRadius: 6))
             }
 

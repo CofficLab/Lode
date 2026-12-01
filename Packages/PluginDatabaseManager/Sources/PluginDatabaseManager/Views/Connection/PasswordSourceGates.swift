@@ -33,7 +33,7 @@ struct PasswordSourceGates: ViewModifier {
             } message: {
                 if let request = viewModel.commandConfirmation {
                     Text(pluginLocalization.string("This connection runs a command on your Mac to retrieve its password."))
-                    Text(request.command).font(.monospaced(.caption)())
+                    Text(request.command).font(.appMonoCaption)
                 }
             }
     }

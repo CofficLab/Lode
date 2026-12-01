@@ -52,20 +52,17 @@ struct ExportSheet: View {
     }
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "square.and.arrow.up")
-                .foregroundStyle(theme.primary)
-            Text(pluginLocalization.string("Export Data"))
-                .font(.appBodyEmphasized)
-                .foregroundColor(theme.textPrimary)
-            Spacer()
+        AppSheetHeader(
+            pluginLocalization.string("Export Data"),
+            systemImage: "square.and.arrow.up",
+            height: 48,
+            horizontalPadding: 16
+        ) {
             AppButton(pluginLocalization.string("Close"), style: .ghost, size: .small) {
                 if viewModel.isExporting { viewModel.cancelExport() }
                 isPresented = false
             }
         }
-        .padding(.horizontal, 16)
-        .frame(height: 48)
     }
 
     private var sourceSection: some View {
@@ -88,13 +85,13 @@ struct ExportSheet: View {
                 Text(pluginLocalization.string("Format"))
                     .font(.appMicroEmphasized)
                     .foregroundStyle(theme.textSecondary)
-                Picker(pluginLocalization.string("Format"), selection: $viewModel.exportFormat) {
-                    ForEach(ExportFormat.allCases, id: \.self) { format in
-                        Text(formatLabel(format)).tag(format)
-                    }
-                }
-                .pickerStyle(.segmented)
-                .labelsHidden()
+                AppSegmentedControl(
+                    ExportFormat.allCases.map(formatLabel),
+                    selection: Binding(
+                        get: { ExportFormat.allCases.firstIndex(of: viewModel.exportFormat) ?? 0 },
+                        set: { viewModel.exportFormat = ExportFormat.allCases[$0] }
+                    )
+                )
                 .disabled(viewModel.isExporting || viewModel.exportCompleted)
             }
         }
@@ -106,13 +103,13 @@ struct ExportSheet: View {
                 Text(pluginLocalization.string("Rows"))
                     .font(.appMicroEmphasized)
                     .foregroundStyle(theme.textSecondary)
-                Picker(pluginLocalization.string("Rows"), selection: $viewModel.exportRange) {
-                    Text(pluginLocalization.string("Current Page")).tag(ExportRowRange.currentPage)
-                    Text(pluginLocalization.string("All Rows")).tag(ExportRowRange.allRows)
-                    Text(pluginLocalization.string("Filtered Rows")).tag(ExportRowRange.filteredRows)
-                }
-                .pickerStyle(.segmented)
-                .labelsHidden()
+                AppSegmentedControl(
+                    rangeCases.map(rangeLabel),
+                    selection: Binding(
+                        get: { rangeCases.firstIndex(of: viewModel.exportRange) ?? 0 },
+                        set: { viewModel.exportRange = rangeCases[$0] }
+                    )
+                )
                 .disabled(viewModel.isExporting || viewModel.exportCompleted)
             }
         }
@@ -208,6 +205,10 @@ struct ExportSheet: View {
     }
 
     // MARK: - Helpers
+
+    private var rangeCases: [ExportRowRange] {
+        [.currentPage, .allRows, .filteredRows]
+    }
 
     private func formatLabel(_ format: ExportFormat) -> String {
         switch format {

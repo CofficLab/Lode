@@ -110,8 +110,7 @@ struct DatabaseSidebarHeaderBar: View {
             if !menuActions.isEmpty {
                 AppIconMenuButton(
                     systemImage: "ellipsis",
-                    label: pluginLocalization.string("More"),
-                    accessibilityIdentifier: identifier("more")
+                    label: pluginLocalization.string("More")
                 ) {
                     ForEach(Array(menuActions.enumerated()), id: \.offset) { index, item in
                         Button {
@@ -123,12 +122,13 @@ struct DatabaseSidebarHeaderBar: View {
                         .accessibilityIdentifier(identifier("menu.\(index)"))
                     }
                 }
+                .accessibilityIdentifier(identifier("more"))
             }
         }
         .padding(.horizontal, 10)
         .padding(.vertical, 6)
         .frame(maxWidth: .infinity)
-        .background(usesAccentTint ? theme.primary.opacity(0.10) : Color.secondary.opacity(0.06))
+        .background(usesAccentTint ? theme.primary.opacity(0.10) : theme.textSecondary.opacity(0.06))
     }
 
     private func identifier(_ suffix: String) -> String {

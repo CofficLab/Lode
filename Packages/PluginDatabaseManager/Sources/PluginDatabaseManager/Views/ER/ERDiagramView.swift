@@ -59,16 +59,15 @@ struct ERDiagramView: View {
     }
 
     private var exportMenu: some View {
-        Menu {
+        AppMenuButton(
+            pluginLocalization.string("Export"),
+            systemImage: "square.and.arrow.up",
+            style: .borderless
+        ) {
             Button(pluginLocalization.string("Export PNG")) { exportPNG() }
             Button(pluginLocalization.string("Export SVG")) { exportText(viewModel.erDiagram?.svgRepresentation(), ext: "svg") }
             Button(pluginLocalization.string("Export Mermaid")) { exportText(viewModel.erDiagram?.mermaidRepresentation(), ext: "mmd") }
-        } label: {
-            Label(pluginLocalization.string("Export"), systemImage: "square.and.arrow.up")
-                .font(.appCaption)
         }
-        .menuStyle(.borderlessButton)
-        .fixedSize()
     }
 
     // MARK: - Content
@@ -80,8 +79,7 @@ struct ERDiagramView: View {
                 .padding(16)
         }
         if viewModel.isLoadingERDiagram && viewModel.erDiagram == nil {
-            ProgressView()
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            AppLoadingOverlay()
         } else if let error = viewModel.erDiagramError {
             VStack(spacing: 12) {
                 AppErrorBanner(message: LocalizedStringKey(error))

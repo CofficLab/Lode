@@ -114,8 +114,7 @@ struct QueryPlanView: View {
             .padding(16)
         }
         if viewModel.isLoadingPlan && viewModel.queryPlan == nil {
-            ProgressView()
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            AppLoadingOverlay()
         } else if let plan = viewModel.queryPlan, !plan.roots.isEmpty {
             ScrollView([.vertical, .horizontal]) {
                 VStack(alignment: .leading, spacing: 6) {
@@ -211,13 +210,7 @@ private struct PlanNodeView: View {
                         .font(.appBodyEmphasized)
                         .foregroundStyle(theme.textPrimary)
                     if isBottleneck {
-                        Text(pluginLocalization.string("Bottleneck"))
-                            .font(.appMicroEmphasized)
-                            .foregroundStyle(theme.warning)
-                            .padding(.horizontal, 6)
-                            .padding(.vertical, 2)
-                            .background(theme.warning.opacity(0.15))
-                            .clipShape(Capsule())
+                        AppTag(pluginLocalization.string("Bottleneck"), style: .warning)
                     }
                     if showDetails, let relation = node.relation {
                         Text(relation)

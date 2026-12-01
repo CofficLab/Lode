@@ -12,8 +12,6 @@ import LumiUI
 /// 通过回调而不是绑定 `showAddConfigSheet` 来降低与父视图的耦合，
 /// 让本视图可在其他空状态场景（例如首次启动引导）中复用。
 struct MainEmptyStateHeaderView: View {
-    @LumiUI.LumiTheme private var theme: any LumiUITheme
-
     // MARK: - Properties
 
     /// 点击「Add Connection」按钮时触发的回调。
@@ -28,18 +26,11 @@ struct MainEmptyStateHeaderView: View {
     // MARK: - Body
 
     var body: some View {
-        VStack(spacing: 12) {
-            Image(systemName: "cylinder.split.1x2")
-                .font(.appLargeTitle)
-                .foregroundColor(theme.textSecondary)
-            Text(pluginLocalization.string("Select a database to connect"))
-                .font(.appTitle)
-                .foregroundColor(theme.textSecondary)
-            Text(pluginLocalization.string("Pick a saved connection below, or add a new one to get started."))
-                .font(.appCaption)
-                .foregroundColor(theme.textSecondary)
-                .multilineTextAlignment(.center)
-                .frame(maxWidth: 360)
+        AppEmptyState(
+            icon: "cylinder.split.1x2",
+            title: pluginLocalization.string("Select a database to connect"),
+            description: pluginLocalization.string("Pick a saved connection below, or add a new one to get started.")
+        ) {
             AppButton(
                 pluginLocalization.string("Add Connection"),
                 systemImage: "plus",

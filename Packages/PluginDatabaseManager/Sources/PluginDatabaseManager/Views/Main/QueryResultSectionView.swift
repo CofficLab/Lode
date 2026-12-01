@@ -47,7 +47,7 @@ struct QueryResultSectionView: View {
                     batchRolledBackBanner
                 }
                 multiExecutionTabs
-                Divider()
+                AppDivider()
                 selectedResultContent
             }
         } else {
@@ -228,7 +228,7 @@ struct QueryResultSectionView: View {
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 6)
-        .background(Material.regularMaterial)
+        .background(theme.appToolbarBackground)
     }
 
     // MARK: - Multi-execution tab bar
@@ -244,35 +244,22 @@ struct QueryResultSectionView: View {
             .padding(.vertical, 4)
         }
         .frame(height: 34)
-        .background(Material.regularMaterial)
+        .background(theme.appToolbarBackground)
     }
 
     private func tabButton(index: Int, execution: StatementExecution) -> some View {
         let isSelected = viewModel.selectedExecutionIndex == index
-        let title = tabTitle(index: index, sql: execution.sql)
-        return Button {
-            viewModel.selectedExecutionIndex = index
-            viewModel.queryResult = execution.result
-        } label: {
-            HStack(spacing: 4) {
-                Image(systemName: execution.succeeded ? "checkmark.circle.fill" : "xmark.circle.fill")
-                    .font(.system(size: 10, weight: .semibold))
-                    .foregroundStyle(execution.succeeded ? theme.success : theme.error)
-                Text(title)
-                    .font(.appMicro)
-                    .lineLimit(1)
-                    .truncationMode(.middle)
-                    .foregroundStyle(theme.textPrimary)
-                Text(String(format: "%.0f ms", execution.durationMs))
-                    .font(.appMicro)
-                    .foregroundStyle(.tertiary)
+        return AppTabItem(
+            title: tabTitle(index: index, sql: execution.sql),
+            systemImage: execution.succeeded ? "checkmark.circle.fill" : "xmark.circle.fill",
+            systemImageTint: execution.succeeded ? theme.success : theme.error,
+            isSelected: isSelected,
+            trailingText: String(format: "%.0f ms", execution.durationMs),
+            onSelect: {
+                viewModel.selectedExecutionIndex = index
+                viewModel.queryResult = execution.result
             }
-            .padding(.horizontal, 8)
-            .padding(.vertical, 4)
-            .background(isSelected ? theme.primary.opacity(0.15) : Color.clear)
-            .clipShape(.rect(cornerRadius: 6))
-        }
-        .buttonStyle(.plain)
+        )
     }
 
     private func tabTitle(index: Int, sql: String) -> String {

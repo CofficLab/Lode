@@ -99,8 +99,7 @@ struct RedisKeyDetailView: View {
     @ViewBuilder
     private var content: some View {
         if viewModel.isLoadingRedisValue && viewModel.selectedRedisValue == nil {
-            ProgressView()
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            AppLoadingOverlay()
         } else if let info = viewModel.selectedRedisKey, info.type == .none {
             AppEmptyState(
                 icon: "questionmark.circle",
