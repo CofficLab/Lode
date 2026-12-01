@@ -233,7 +233,7 @@ struct QueryResultView: View {
         HStack(spacing: 0) {
             Text("#")
                 .font(.appMicroEmphasized)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(theme.textSecondary)
                 .frame(width: Self.rowNumberWidth, alignment: .center)
                 .border(theme.appSubtleBorder)
                 .accessibilityHidden(true)
@@ -242,7 +242,7 @@ struct QueryResultView: View {
             }
             Spacer(minLength: 0)
         }
-        .background(Material.regularMaterial)
+        .background(theme.appToolbarBackground)
     }
 
     @ViewBuilder
@@ -326,9 +326,9 @@ struct QueryResultView: View {
         return HStack(spacing: 0) {
             Text("\(rowIndex + 1)")
                 .font(.appMicro)
-                .foregroundStyle(isDeleted ? theme.error : .secondary)
+                .foregroundStyle(isDeleted ? theme.error : theme.textSecondary)
                 .frame(width: Self.rowNumberWidth, alignment: .center)
-                .background(isDeleted ? theme.error.opacity(0.1) : Color.secondary.opacity(0.04))
+                .background(isDeleted ? theme.error.opacity(0.1) : theme.appListRowBackground)
                 .border(theme.appSubtleBorder.opacity(0.7))
                 .accessibilityLabel(String(format: pluginLocalization.string("Row %d"), rowIndex + 1))
 

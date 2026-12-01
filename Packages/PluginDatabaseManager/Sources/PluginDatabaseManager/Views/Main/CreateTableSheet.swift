@@ -57,17 +57,14 @@ struct CreateTableSheet: View {
     }
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "tablecells.badge.ellipsis")
-                .foregroundStyle(theme.primary)
-            Text(pluginLocalization.string("New Table"))
-                .font(.appBodyEmphasized)
-                .foregroundColor(theme.textPrimary)
-            Spacer()
+        AppSheetHeader(
+            pluginLocalization.string("New Table"),
+            systemImage: "tablecells.badge.ellipsis",
+            height: 48,
+            horizontalPadding: 16
+        ) {
             AppButton(pluginLocalization.string("Close"), style: .ghost, size: .small) { isPresented = false }
         }
-        .padding(.horizontal, 16)
-        .frame(height: 48)
     }
 
     private var nameSection: some View {
@@ -300,7 +297,7 @@ private struct AddForeignKeySheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text(pluginLocalization.string("Add Foreign Key")).font(.title3.weight(.semibold))
+            Text(pluginLocalization.string("Add Foreign Key")).font(.appTitle)
             Form {
                 TextField(pluginLocalization.string("Referenced Table"), text: $referencedTable)
                 TextField(pluginLocalization.string("Referenced Columns (comma-separated)"), text: $referencedColumnsText)
@@ -331,7 +328,7 @@ private struct AddForeignKeySheet: View {
                 }
             }
             .frame(maxHeight: 160)
-            if let errorMessage { Text(errorMessage).font(.appCaption).foregroundStyle(.red) }
+            if let errorMessage { AppFieldError(errorMessage) }
             HStack {
                 Spacer()
                 AppButton(pluginLocalization.string("Cancel"), style: .secondary, size: .small) { isPresented = false }

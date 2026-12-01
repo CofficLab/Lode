@@ -142,29 +142,30 @@ struct ConnectionsListView: View {
     // MARK: - Empty State
 
     private var emptyState: some View {
-        VStack(spacing: 8) {
-            SidebarEmptyView(
-                systemImage: "cylinder.split.1x2",
-                title: pluginLocalization.string("No saved connections"),
-                description: pluginLocalization.string("Click + to add a new connection.")
-            )
-            AppButton(
-                pluginLocalization.string("Add Connection"),
-                systemImage: "plus",
-                style: .secondary,
-                size: .small,
-                action: { showAddConfigSheet = true }
-            )
-            .accessibilityIdentifier("database.connections.empty-add")
-            .padding(.top, 4)
-            AppButton(
-                pluginLocalization.string("Import Connections"),
-                systemImage: "square.and.arrow.down",
-                style: .ghost,
-                size: .small,
-                action: { showImportSheet = true }
-            )
-            .accessibilityIdentifier("database.connections.empty-import")
+        AppEmptyState(
+            icon: "cylinder.split.1x2",
+            title: pluginLocalization.string("No saved connections"),
+            description: pluginLocalization.string("Click + to add a new connection."),
+            size: .compact
+        ) {
+            VStack(spacing: 8) {
+                AppButton(
+                    pluginLocalization.string("Add Connection"),
+                    systemImage: "plus",
+                    style: .secondary,
+                    size: .small,
+                    action: { showAddConfigSheet = true }
+                )
+                .accessibilityIdentifier("database.connections.empty-add")
+                AppButton(
+                    pluginLocalization.string("Import Connections"),
+                    systemImage: "square.and.arrow.down",
+                    style: .ghost,
+                    size: .small,
+                    action: { showImportSheet = true }
+                )
+                .accessibilityIdentifier("database.connections.empty-import")
+            }
         }
     }
 

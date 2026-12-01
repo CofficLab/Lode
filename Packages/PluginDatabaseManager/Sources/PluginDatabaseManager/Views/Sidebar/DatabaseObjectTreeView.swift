@@ -39,35 +39,19 @@ struct DatabaseObjectTreeView: View {
                 schemaContextBar(config)
             }
 
-            HStack(spacing: 6) {
-                Image(systemName: "magnifyingglass")
-                    .font(.system(size: 11))
-                    .foregroundStyle(.secondary)
-                TextField(pluginLocalization.string("Filter objects"), text: $searchText)
-                    .textFieldStyle(.plain)
-                    .font(.appCaption)
-                if !searchText.isEmpty {
-                    Button {
-                        searchText = ""
-                    } label: {
-                        Image(systemName: "xmark.circle.fill")
-                            .font(.system(size: 11))
-                            .foregroundStyle(.secondary)
-                    }
-                    .buttonStyle(.plain)
-                }
-            }
-            .padding(.horizontal, 8)
-            .padding(.vertical, 5)
-            .background(theme.appSubtleBorder, in: .rect(cornerRadius: 6))
+            AppSearchBar(
+                text: $searchText,
+                localizedPlaceholder: pluginLocalization.string("Filter objects")
+            )
             .padding(.horizontal, 8)
             .padding(.bottom, 8)
 
             if groupedNodes.isEmpty {
-                SidebarEmptyView(
-                    systemImage: "tablecells",
+                AppEmptyState(
+                    icon: "tablecells",
                     title: pluginLocalization.string("No objects"),
-                    description: pluginLocalization.string("Click Reload to refresh the object list.")
+                    description: pluginLocalization.string("Click Reload to refresh the object list."),
+                    size: .compact
                 )
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
@@ -138,7 +122,7 @@ struct DatabaseObjectTreeView: View {
         selection: String,
         onSelect: @escaping (String) -> Void
     ) -> some View {
-        Menu {
+        AppMenuButton(title, systemImage: systemImage, style: .pill) {
             if items.isEmpty {
                 Text(pluginLocalization.string("None available"))
             } else {
@@ -154,24 +138,7 @@ struct DatabaseObjectTreeView: View {
                     }
                 }
             }
-        } label: {
-            HStack(spacing: 4) {
-                Image(systemName: systemImage)
-                    .font(.system(size: 10))
-                Text(title)
-                    .font(.appCaption)
-                    .lineLimit(1)
-                    .truncationMode(.middle)
-                Image(systemName: "chevron.down")
-                    .font(.system(size: 8))
-            }
-            .foregroundStyle(theme.textSecondary)
-            .padding(.horizontal, 8)
-            .padding(.vertical, 5)
-            .background(theme.appSubtleBorder, in: .rect(cornerRadius: 6))
         }
-        .menuStyle(.borderlessButton)
-        .fixedSize()
     }
 
     // MARK: - Derived

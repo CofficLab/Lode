@@ -13,7 +13,7 @@ struct AddSchemaColumnSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text(pluginLocalization.string("Add Column")).font(.title3.weight(.semibold))
+            Text(pluginLocalization.string("Add Column")).font(.appTitle)
             Form {
                 TextField(pluginLocalization.string("Name"), text: $name)
                 TextField(pluginLocalization.string("Data Type"), text: $dataType)
@@ -22,7 +22,7 @@ struct AddSchemaColumnSheet: View {
             }
             .formStyle(.grouped)
             if let errorMessage {
-                Text(errorMessage).font(.appCaption).foregroundStyle(.red)
+                AppFieldError(errorMessage)
             }
             HStack {
                 Spacer()
@@ -62,10 +62,10 @@ struct RenameSchemaColumnSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text(pluginLocalization.string("Rename Column")).font(.title3.weight(.semibold))
+            Text(pluginLocalization.string("Rename Column")).font(.appTitle)
             TextField(pluginLocalization.string("Name"), text: $name)
             if let errorMessage {
-                Text(errorMessage).font(.appCaption).foregroundStyle(.red)
+                AppFieldError(errorMessage)
             }
             HStack {
                 Spacer()
@@ -97,7 +97,7 @@ struct AddSchemaIndexSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text(pluginLocalization.string("Add Index")).font(.title3.weight(.semibold))
+            Text(pluginLocalization.string("Add Index")).font(.appTitle)
             TextField(pluginLocalization.string("Index Name"), text: $name)
             Toggle(pluginLocalization.string("Unique Index"), isOn: $isUnique)
             Text(pluginLocalization.string("Columns")).font(.appCaption).foregroundStyle(.secondary)
@@ -115,7 +115,7 @@ struct AddSchemaIndexSheet: View {
                 }
             }
             .frame(maxHeight: 180)
-            if let errorMessage { Text(errorMessage).font(.appCaption).foregroundStyle(.red) }
+            if let errorMessage { AppFieldError(errorMessage) }
             HStack {
                 Spacer()
                 AppButton(pluginLocalization.string("Cancel"), style: .secondary, size: .small) { isPresented = false }

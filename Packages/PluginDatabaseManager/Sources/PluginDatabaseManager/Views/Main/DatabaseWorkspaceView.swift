@@ -54,7 +54,7 @@ public struct DatabaseWorkspaceView: View {
                 Text(pluginLocalization.string("This connection asks for confirmation before writes."))
                 Text("\(request.writeCount) " + pluginLocalization.string("write statement(s) will be executed."))
                 if let preview = request.previewSQL {
-                    Text(preview).font(.monospaced(.caption)())
+                    Text(preview).font(.appMonoCaption)
                 }
             }
         }
@@ -88,8 +88,7 @@ public struct DatabaseWorkspaceView: View {
     private var moreMenu: some View {
         AppIconMenuButton(
             systemImage: "ellipsis",
-            label: pluginLocalization.string("More"),
-            accessibilityIdentifier: "database.workspace.more"
+            label: pluginLocalization.string("More")
         ) {
             if viewModel.isConnected, viewModel.openTableObject != nil {
                 tableActions
@@ -149,6 +148,7 @@ public struct DatabaseWorkspaceView: View {
                 Label(pluginLocalization.string("Toggle Inspector"), systemImage: "sidebar.trailing")
             }
         }
+        .accessibilityIdentifier("database.workspace.more")
     }
 
     // MARK: - 表浏览操作

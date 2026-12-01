@@ -96,13 +96,7 @@ public struct DatabaseInspectorView: View {
     @ViewBuilder
     private func schemaContent(for object: DatabaseObject) -> some View {
         if viewModel.isLoadingTableSchema, viewModel.selectedTableSchema == nil {
-            VStack(spacing: 10) {
-                ProgressView()
-                Text(pluginLocalization.string("Loading structure…"))
-                    .font(.appCaption)
-                    .foregroundStyle(.secondary)
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            AppLoadingOverlay(message: LocalizedStringKey(pluginLocalization.string("Loading structure…")))
         } else if let error = viewModel.tableSchemaError, viewModel.selectedTableSchema == nil {
             AppEmptyState(
                 icon: "exclamationmark.triangle",
@@ -115,10 +109,10 @@ public struct DatabaseInspectorView: View {
                 if let error = viewModel.tableSchemaError {
                     Label(error, systemImage: "exclamationmark.triangle.fill")
                         .font(.appCaption)
-                        .foregroundStyle(.red)
+                        .foregroundStyle(theme.error)
                         .padding(10)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(Color.red.opacity(0.08))
+                        .background(theme.error.opacity(0.08))
                     AppDivider()
                 }
                 sectionPicker(for: schema)
@@ -283,10 +277,12 @@ public struct DatabaseInspectorView: View {
         @ViewBuilder content: @escaping (Item) -> Content
     ) -> some View {
         if items.isEmpty {
-            Text(pluginLocalization.string("No items"))
-                .font(.appCaption)
-                .foregroundStyle(.secondary)
-                .frame(maxWidth: .infinity, minHeight: 80)
+            AppEmptyState(
+                icon: "tray",
+                title: pluginLocalization.string("No items"),
+                size: .inline
+            )
+            .frame(maxWidth: .infinity, minHeight: 80)
         } else {
             LazyVStack(spacing: 8) {
                 ForEach(Array(items.enumerated()), id: \.offset) { _, item in
@@ -484,15 +480,11 @@ private struct SchemaColumnCard: View {
                     Spacer(minLength: 6)
                     ForEach(badges, id: \.self) { AppTag($0, systemImage: nil, style: .subtle) }
                     if canEdit {
-                        Menu {
+                        AppIconMenuButton(systemImage: "ellipsis") {
                             Button(pluginLocalization.string("Rename…"), action: onRename)
                             Button(pluginLocalization.string("Drop Column…"), role: .destructive, action: onDrop)
                                 .disabled(column.isPrimaryKey)
-                        } label: {
-                            Image(systemName: "ellipsis")
                         }
-                        .menuStyle(.borderlessButton)
-                        .fixedSize()
                     }
                 }
                 Text(column.dataType).font(.appMicro).foregroundStyle(.secondary)
@@ -537,13 +529,9 @@ private struct SchemaIndexCard: View {
                     Spacer()
                     AppTag(index.isUnique ? "UNIQUE" : "INDEX", systemImage: nil, style: .subtle)
                     if canEdit {
-                        Menu {
+                        AppIconMenuButton(systemImage: "ellipsis") {
                             Button(pluginLocalization.string("Drop Index…"), role: .destructive, action: onDrop)
-                        } label: {
-                            Image(systemName: "ellipsis")
                         }
-                        .menuStyle(.borderlessButton)
-                        .fixedSize()
                     }
                 }
                 Text(index.columns.joined(separator: ", ")).font(.appMicro).foregroundStyle(.secondary)

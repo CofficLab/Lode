@@ -30,6 +30,17 @@ struct ImportDataSheet: View {
         viewModel.selectedConfig?.type.capabilities.supportsSchemaEditing == true
     }
 
+    private var targetModes: [TargetMode] {
+        supportsNewTable ? [.existingTable, .newTable] : [.existingTable]
+    }
+
+    private func targetLabel(_ mode: TargetMode) -> String {
+        switch mode {
+        case .existingTable: pluginLocalization.string("Existing Table")
+        case .newTable: pluginLocalization.string("New Table")
+        }
+    }
+
     private var selectedTable: DatabaseObject? {
         targetTables.first { $0.id == selectedTableID }
     }
@@ -114,20 +125,17 @@ struct ImportDataSheet: View {
     }
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "square.and.arrow.down")
-                .foregroundStyle(theme.primary)
-            Text(pluginLocalization.string("Import Data"))
-                .font(.appBodyEmphasized)
-                .foregroundColor(theme.textPrimary)
-            Spacer()
+        AppSheetHeader(
+            pluginLocalization.string("Import Data"),
+            systemImage: "square.and.arrow.down",
+            height: 48,
+            horizontalPadding: 16
+        ) {
             AppButton(pluginLocalization.string("Close"), style: .ghost, size: .small) {
                 if viewModel.isImporting { viewModel.cancelImport() }
                 isPresented = false
             }
         }
-        .padding(.horizontal, 16)
-        .frame(height: 48)
     }
 
     private var emptyState: some View {
@@ -213,19 +221,19 @@ struct ImportDataSheet: View {
         switch cell {
         case .text(let value):
             Text(value)
-                .font(.monospaced(.caption)())
+                .font(.appMonoCaption)
                 .foregroundColor(theme.textPrimary)
                 .lineLimit(1)
                 .truncationMode(.tail)
         case .null:
             Text("NULL")
-                .font(.monospaced(.caption)())
+                .font(.appMonoCaption)
                 .italic()
                 .foregroundColor(theme.textTertiary)
                 .lineLimit(1)
         case .missing:
             Text("—")
-                .font(.monospaced(.caption)())
+                .font(.appMonoCaption)
                 .foregroundColor(theme.textTertiary)
                 .lineLimit(1)
         }
@@ -237,14 +245,13 @@ struct ImportDataSheet: View {
                 Text(pluginLocalization.string("Target"))
                     .font(.appMicroEmphasized)
                     .foregroundStyle(theme.textSecondary)
-                Picker(pluginLocalization.string("Target"), selection: $targetMode) {
-                    Text(pluginLocalization.string("Existing Table")).tag(TargetMode.existingTable)
-                    if supportsNewTable {
-                        Text(pluginLocalization.string("New Table")).tag(TargetMode.newTable)
-                    }
-                }
-                .pickerStyle(.segmented)
-                .labelsHidden()
+                AppSegmentedControl(
+                    targetModes.map(targetLabel),
+                    selection: Binding(
+                        get: { targetModes.firstIndex(of: targetMode) ?? 0 },
+                        set: { targetMode = targetModes[$0] }
+                    )
+                )
                 .disabled(viewModel.isImporting || viewModel.importCompleted)
                 switch targetMode {
                 case .existingTable:
@@ -351,7 +358,7 @@ struct ImportDataSheet: View {
                         VStack(alignment: .leading, spacing: 4) {
                             ForEach(Array(viewModel.importBadRows.enumerated()), id: \.offset) { _, badRow in
                                 Text("\(badRow.rowNumber). \(badRow.message)")
-                                    .font(.monospaced(.caption)())
+                                    .font(.appMonoCaption)
                                     .foregroundColor(theme.textSecondary)
                                     .frame(maxWidth: .infinity, alignment: .leading)
                             }

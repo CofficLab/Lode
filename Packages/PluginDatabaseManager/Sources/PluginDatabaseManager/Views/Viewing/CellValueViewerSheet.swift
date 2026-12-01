@@ -38,10 +38,9 @@ struct CellValueViewerSheet: View {
             AppDivider()
             toolbar
             if mode == .json {
-                GlassTextField(
-                    title: pluginLocalization.string("Search keys and values"),
+                AppSearchBar(
                     text: $search,
-                    placeholder: pluginLocalization.string("Search keys and values")
+                    localizedPlaceholder: pluginLocalization.string("Search keys and values")
                 )
                 .padding(.horizontal, 12)
                 .padding(.vertical, 6)
@@ -60,24 +59,16 @@ struct CellValueViewerSheet: View {
     // MARK: - Header / footer
 
     private var header: some View {
-        HStack(spacing: 8) {
-            Image(systemName: modeIcon)
-                .foregroundStyle(theme.primary)
-            Text(column)
-                .font(.appBodyEmphasized)
-                .foregroundStyle(theme.textPrimary)
-                .lineLimit(1)
-                .truncationMode(.middle)
-            Text(modeLabel)
-                .font(.appCaption)
-                .foregroundStyle(theme.textSecondary)
-            Spacer()
+        AppSheetHeader(
+            column,
+            systemImage: modeIcon,
+            subtitle: modeLabel,
+            height: 44
+        ) {
             AppIconButton(systemImage: "xmark", label: pluginLocalization.string("Close"), size: .compact) {
                 dismiss()
             }
         }
-        .padding(.horizontal, 12)
-        .frame(height: 44)
     }
 
     private var footer: some View {
@@ -128,13 +119,14 @@ struct CellValueViewerSheet: View {
     private var toolbar: some View {
         HStack(spacing: 8) {
             if !nodes.isEmpty {
-                Picker("", selection: $mode) {
-                    Text(pluginLocalization.string("JSON Tree")).tag(Mode.json)
-                    Text(pluginLocalization.string("Plain Text")).tag(Mode.text)
-                }
-                .pickerStyle(.segmented)
-                .labelsHidden()
-                .frame(width: 220)
+                AppSegmentedControl(
+                    [pluginLocalization.string("JSON Tree"), pluginLocalization.string("Plain Text")],
+                    selection: Binding(
+                        get: { mode == .json ? 0 : 1 },
+                        set: { mode = ($0 == 0) ? .json : .text }
+                    ),
+                    maxWidth: 220
+                )
             }
             Spacer()
             switch mode {
@@ -178,8 +170,7 @@ struct CellValueViewerSheet: View {
     @ViewBuilder
     private var content: some View {
         if isLoading {
-            ProgressView()
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            AppLoadingOverlay()
         } else {
             switch mode {
             case .json: jsonContent

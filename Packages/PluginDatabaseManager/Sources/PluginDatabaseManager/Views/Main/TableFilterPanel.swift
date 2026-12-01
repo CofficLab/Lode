@@ -23,7 +23,7 @@ struct TableFilterPanel: View {
             }
             if let preview = viewModel.filterPreviewSQL {
                 Text(preview)
-                    .font(.monospaced(.caption)())
+                    .font(.appMonoCaption)
                     .foregroundColor(theme.textSecondary)
                     .textSelection(.enabled)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -46,13 +46,14 @@ struct TableFilterPanel: View {
                 .font(.appBodyEmphasized)
                 .foregroundColor(theme.textPrimary)
             Spacer()
-            Picker("", selection: $viewModel.tableFilter.useRawWhere) {
-                Text(pluginLocalization.string("Conditions")).tag(false)
-                Text(pluginLocalization.string("Raw WHERE")).tag(true)
-            }
-            .pickerStyle(.segmented)
-            .labelsHidden()
-            .frame(width: 200)
+            AppSegmentedControl(
+                [pluginLocalization.string("Conditions"), pluginLocalization.string("Raw WHERE")],
+                selection: Binding(
+                    get: { viewModel.tableFilter.useRawWhere ? 1 : 0 },
+                    set: { viewModel.tableFilter.useRawWhere = ($0 == 1) }
+                ),
+                maxWidth: 200
+            )
             AppIconButton(systemImage: "xmark", label: pluginLocalization.string("Close"), size: .compact) {
                 viewModel.showFilterPanel = false
             }
@@ -158,7 +159,7 @@ struct TableFilterPanel: View {
                 .foregroundColor(theme.textSecondary)
             TextField("age > 18 AND name LIKE 'a%'", text: $viewModel.tableFilter.rawWhere, axis: .vertical)
                 .textFieldStyle(.plain)
-                .font(.monospaced(.caption)())
+                .font(.appMonoCaption)
                 .foregroundColor(theme.textPrimary)
                 .lineLimit(2...4)
                 .padding(8)

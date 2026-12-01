@@ -236,38 +236,36 @@ public struct MainView: View {
     }
 
     /// SQL 文件外部变更横幅：Reload（采用磁盘版本）/ Save As（本地改动另存新文件）/ Keep Editing。
-    /// AppErrorBanner 仅支持单按钮，故沿用 largeDocumentNotice 的语义色 HStack 自持双按钮。
     @ViewBuilder
     private var sqlFileConflictBanner: some View {
         if let conflict = viewModel.sqlFileConflict {
-            HStack(spacing: 8) {
-                Image(systemName: "exclamationmark.triangle.fill")
-                    .foregroundStyle(theme.warning)
-                Text(bannerMessage(for: conflict))
-                    .font(.appCaption)
-                    .foregroundColor(theme.textSecondary)
-                Spacer(minLength: 8)
-                if conflict.change == .modified {
-                    AppButton(pluginLocalization.string("Reload"), style: .secondary, size: .small) {
-                        viewModel.reloadActiveSQLFile()
+            AppActionBanner(
+                kind: .warning,
+                title: pluginLocalization.string("File Changed on Disk"),
+                message: bannerMessage(for: conflict)
+            ) {
+                HStack(spacing: 8) {
+                    if conflict.change == .modified {
+                        AppButton(pluginLocalization.string("Reload"), style: .secondary, size: .small) {
+                            viewModel.reloadActiveSQLFile()
+                        }
+                        .help(pluginLocalization.string("Discard local edits and load the disk version"))
                     }
-                    .help(pluginLocalization.string("Discard local edits and load the disk version"))
+                    AppButton(pluginLocalization.string("Save As…"), style: .primary, size: .small) {
+                        viewModel.presentSaveSQLPanel()
+                    }
+                    .help(pluginLocalization.string("Save local edits to a new file"))
+                    AppIconButton(
+                        systemImage: "xmark",
+                        label: pluginLocalization.string("Keep Editing"),
+                        size: .compact,
+                        action: { viewModel.dismissSQLFileConflict() }
+                    )
+                    .help(pluginLocalization.string("Keep editing and acknowledge the disk version"))
                 }
-                AppButton(pluginLocalization.string("Save As…"), style: .primary, size: .small) {
-                    viewModel.presentSaveSQLPanel()
-                }
-                .help(pluginLocalization.string("Save local edits to a new file"))
-                AppIconButton(
-                    systemImage: "xmark",
-                    label: pluginLocalization.string("Keep Editing"),
-                    size: .compact,
-                    action: { viewModel.dismissSQLFileConflict() }
-                )
-                .help(pluginLocalization.string("Keep editing and acknowledge the disk version"))
             }
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
-            .background(theme.warning.opacity(0.12))
         }
     }
 
@@ -334,8 +332,7 @@ public struct MainView: View {
     private func overflowMenu(statementCount: Int) -> some View {
         AppIconMenuButton(
             systemImage: "ellipsis",
-            label: pluginLocalization.string("More"),
-            accessibilityIdentifier: "database.query.more"
+            label: pluginLocalization.string("More")
         ) {
             if statementCount > 1 {
                 Button(
@@ -367,6 +364,7 @@ public struct MainView: View {
             Button(pluginLocalization.string("Disconnect"), systemImage: "bolt.horizontal.circle", action: { Task { await viewModel.disconnect() } })
                 .accessibilityIdentifier("database.query.disconnect")
         }
+        .accessibilityIdentifier("database.query.more")
     }
 
     // MARK: - Empty state
@@ -385,7 +383,7 @@ private struct QueryElapsedLabel: View {
 
     var body: some View {
         Text(String(format: "%.1fs", elapsed))
-            .font(.monospaced(.caption)())
+            .font(.appMonoCaption)
             .foregroundStyle(theme.textSecondary)
             .onReceive(timer) { _ in
                 elapsed = Date().timeIntervalSince(start)

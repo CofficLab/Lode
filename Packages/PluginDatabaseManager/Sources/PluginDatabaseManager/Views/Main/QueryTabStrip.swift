@@ -14,7 +14,6 @@ struct QueryTabStrip: View {
     @ObservedObject var viewModel: DatabaseViewModel
     @ObservedObject private var workspace: QueryWorkspaceStore
 
-    @State private var hoveredTabID: UUID?
     @State private var renameRequest: RenameRequest?
 
     private struct RenameRequest: Identifiable {
@@ -42,7 +41,7 @@ struct QueryTabStrip: View {
         }
         .padding(.trailing, 8 + viewModel.workspaceOverlayTrailingInset)
         .frame(height: 36)
-        .background(Material.regularMaterial)
+        .appSurface(style: .toolbar, cornerRadius: 0)
         .sheet(item: $renameRequest) { request in
             renameSheet(request)
         }
@@ -53,64 +52,21 @@ struct QueryTabStrip: View {
     private func tabButton(_ tab: QueryTab) -> some View {
         let isSelected = workspace.activeTabID == tab.id
         let isRunning = viewModel.runningTabID == tab.id
-        let showClose = isSelected || hoveredTabID == tab.id
-        return HStack(spacing: 5) {
-            if isRunning {
-                ProgressView()
-                    .controlSize(.mini)
-                    .scaleEffect(0.6)
-                    .frame(width: 8, height: 8)
-            } else if tab.isDirty {
-                Circle()
-                    .fill(theme.warning)
-                    .frame(width: 6, height: 6)
-            } else if tab.isFileBacked {
-                Image(systemName: "doc.text")
-                    .font(.system(size: 9))
-                    .foregroundStyle(theme.textTertiary)
-                    .frame(width: 8, height: 8)
-            }
-            Text(tab.title)
-                .font(.appMicro)
-                .lineLimit(1)
-                .truncationMode(.middle)
-                .foregroundStyle(isSelected ? theme.textPrimary : theme.textSecondary)
-                .frame(maxWidth: 140)
-            if showClose {
-                Button {
-                    viewModel.closeQueryTab(id: tab.id)
-                } label: {
-                    Image(systemName: "xmark")
-                        .font(.system(size: 8, weight: .bold))
-                        .foregroundStyle(theme.textTertiary)
-                        .frame(width: 12, height: 12)
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .help(pluginLocalization.string("Close tab"))
-            }
-        }
-        .padding(.horizontal, 8)
-        .padding(.vertical, 5)
-        .background(isSelected ? theme.primary.opacity(0.15) : Color.clear)
-        .clipShape(.rect(cornerRadius: 6))
-        .contentShape(Rectangle())
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel(tab.title)
-        .accessibilityValue(tab.isDirty
-            ? pluginLocalization.string("Unsaved changes")
-            : (isRunning ? pluginLocalization.string("Running") : ""))
-        .accessibilityAddTraits(isSelected ? [.isButton, .isSelected] : .isButton)
-        .accessibilityAction { viewModel.selectQueryTab(id: tab.id) }
-        .accessibilityAction(named: pluginLocalization.string("Close")) {
-            viewModel.closeQueryTab(id: tab.id)
-        }
-        .accessibilityAction(named: pluginLocalization.string("Rename…")) {
-            renameRequest = RenameRequest(id: tab.id, title: tab.title)
-        }
-        .onHover { hoveredTabID = $0 ? tab.id : (hoveredTabID == tab.id ? nil : hoveredTabID) }
-        .onTapGesture { viewModel.selectQueryTab(id: tab.id) }
-        .onTapGesture(count: 2) { renameRequest = RenameRequest(id: tab.id, title: tab.title) }
+        return AppTabItem(
+            title: tab.title,
+            systemImage: tab.isFileBacked ? "doc.text" : nil,
+            isSelected: isSelected,
+            isDirty: tab.isDirty,
+            isBusy: isRunning,
+            titleMaxWidth: 140,
+            closeButtonVisibility: .selectedOrHovered,
+            accessibilityValue: tab.isDirty
+                ? pluginLocalization.string("Unsaved changes")
+                : (isRunning ? pluginLocalization.string("Running") : ""),
+            onSelect: { viewModel.selectQueryTab(id: tab.id) },
+            onClose: { viewModel.closeQueryTab(id: tab.id) },
+            onRename: { renameRequest = RenameRequest(id: tab.id, title: tab.title) }
+        )
         .contextMenu {
             Button(pluginLocalization.string("Rename…")) {
                 renameRequest = RenameRequest(id: tab.id, title: tab.title)
