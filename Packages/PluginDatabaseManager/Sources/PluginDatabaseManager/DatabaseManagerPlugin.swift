@@ -129,7 +129,11 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
                     )
                     toolbar?.addToolbarItems([
                         ToolbarItem(id: "\(self.id).title", title: self.metadata.name, placement: .center, category: .global, order: 0) {
-                            Text(self.metadata.name).font(.headline)
+                            // 标题跟随选中的连接：未选连接时回退到插件名。
+                            DatabaseToolbarTitleView(
+                                viewModel: self.viewModel,
+                                fallbackTitle: self.metadata.name
+                            )
                         },
                     ])
                 } else {
