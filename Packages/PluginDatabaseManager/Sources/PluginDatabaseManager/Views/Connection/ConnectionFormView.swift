@@ -29,6 +29,7 @@ struct ConnectionFormView: View {
     @State private var safeMode: ConnectionSafeMode = .off
     @State private var group = ""
     @State private var color: ConnectionColor = .none
+    @State private var environment: ConnectionEnvironment?
     @State private var passwordSourceKind: PasswordSourceKind = .keychain
     @State private var passwordFilePath = ""
     @State private var passwordVariableName = ""
@@ -210,6 +211,7 @@ struct ConnectionFormView: View {
         AppCard {
             VStack(alignment: .leading, spacing: 10) {
                 sectionHeader(pluginLocalization.string("Options"), systemImage: "slider.horizontal.3")
+                environmentPicker
                 safeModePicker
                 agentAccessRow
                 organizationSection
@@ -337,6 +339,30 @@ struct ConnectionFormView: View {
             Toggle("", isOn: $agentAccessEnabled)
                 .labelsHidden()
                 .toggleStyle(.switch)
+        }
+    }
+
+    /// 环境级别：连接成功后由工具栏徽章与色条提示，区分生产/预发/测试/开发/本地。适用于所有引擎。
+    private var environmentPicker: some View {
+        HStack(alignment: .top) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(pluginLocalization.string("Environment"))
+                    .font(.appCaption)
+                    .foregroundColor(theme.textSecondary)
+                Text(pluginLocalization.string("Shown in the toolbar after connecting so you can tell which database you are on."))
+                    .font(.appMicro)
+                    .foregroundColor(theme.textTertiary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 8)
+            Picker("", selection: $environment) {
+                Text(pluginLocalization.string("None")).tag(ConnectionEnvironment?.none)
+                ForEach(ConnectionEnvironment.allCases, id: \.self) { option in
+                    Text(pluginLocalization.string(option.displayTitle)).tag(ConnectionEnvironment?.some(option))
+                }
+            }
+            .pickerStyle(.menu)
+            .frame(width: 160)
         }
     }
 
@@ -505,6 +531,7 @@ struct ConnectionFormView: View {
         safeMode = editing.safeMode
         group = editing.group ?? ""
         color = editing.connectionColor
+        environment = editing.environment
         if let source = editing.passwordSource {
             passwordSourceKind = source.kind
             passwordFilePath = source.filePath ?? ""
@@ -646,6 +673,8 @@ struct ConnectionFormView: View {
         // 组织选项（分组/颜色）适用于所有引擎；空值移除对应键。
         config = config.withGroup(group)
         config = config.withConnectionColor(color)
+        // 环境级别仅用于连接后的视觉提示；未选择时移除该键，工具栏不显示徽章与色条。
+        config = config.withEnvironment(environment)
         // 密码来源仅对网络引擎有意义；按来源校验必填字段，默认 Keychain 移除该键。
         if type.capabilities.supportsPasswordSources {
             let source = ConnectionPasswordSource(
