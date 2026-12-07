@@ -13,6 +13,7 @@ import SwiftUI
 /// - Phase 4：EXPLAIN 可视化
 /// - Phase 6：ER 关系图
 public struct DatabaseWorkspaceView: View {
+    @LumiUI.LumiTheme private var theme: any LumiUITheme
     @ObservedObject var viewModel: DatabaseViewModel
 
     public init(viewModel: DatabaseViewModel) {
@@ -20,18 +21,28 @@ public struct DatabaseWorkspaceView: View {
     }
 
     public var body: some View {
-        // macOS 13 兼容实现：`.inspector(isPresented:)` 是 macOS 14 独占 API，
-        // 这里改用 HStack 自行实现右侧可开关面板（宽度与 `.inspectorColumnWidth`
-        // 的 240...560 区间保持一致）。
-        HStack(spacing: 0) {
-            MainView(viewModel: viewModel)
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
+        VStack(spacing: 0) {
+            // 环境色条：紧贴宿主工具栏下沿，横贯整个工作区，让数据库级别在余光里也能看到。
+            if let environment = viewModel.connectedEnvironment {
+                Rectangle()
+                    .fill(environment.stripColor(theme))
+                    .frame(height: 2)
+                    .accessibilityIdentifier("database.workspace.environmentStrip")
+            }
 
-            if viewModel.inspectorVisible {
-                AppDivider()
-                    .frame(width: 1)
-                DatabaseInspectorView(viewModel: viewModel)
-                    .frame(minWidth: 240, idealWidth: 320, maxWidth: 560)
+            // macOS 13 兼容实现：`.inspector(isPresented:)` 是 macOS 14 独占 API，
+            // 这里改用 HStack 自行实现右侧可开关面板（宽度与 `.inspectorColumnWidth`
+            // 的 240...560 区间保持一致）。
+            HStack(spacing: 0) {
+                MainView(viewModel: viewModel)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+
+                if viewModel.inspectorVisible {
+                    AppDivider()
+                        .frame(width: 1)
+                    DatabaseInspectorView(viewModel: viewModel)
+                        .frame(minWidth: 240, idealWidth: 320, maxWidth: 560)
+                }
             }
         }
         .overlay(alignment: .topTrailing) {

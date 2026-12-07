@@ -48,6 +48,13 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
     /// 侧边栏当前展示的内容：数据浏览（Tables/Keys）或连接列表。
     @Published public var sidebarMode: DatabaseSidebarMode = .browser
 
+    /// 已连接配置的环境级别；未连接或未设置级别时为 nil。
+    /// 工具栏徽章与工作区顶部色条据此决定是否提示，避免两处各自判断连接状态。
+    var connectedEnvironment: ConnectionEnvironment? {
+        guard isConnected else { return nil }
+        return selectedConfig?.environment
+    }
+
     /// 当前活动的库/schema 上下文。可与持久化的 ``DatabaseConfig/database`` 不同：
     /// 用户在对象树切换库（MySQL/PG，重连）或 schema（PG，SET search_path）后在此反映，
     /// 侧边栏对象树与查询限定都跟随它，而不改动已保存的连接配置。
