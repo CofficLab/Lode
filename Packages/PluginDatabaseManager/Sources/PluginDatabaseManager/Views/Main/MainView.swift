@@ -330,10 +330,7 @@ public struct MainView: View {
 
     /// 工具条其余动作收进「更多」菜单，工具条仅保留运行与更多两个入口。
     private func overflowMenu(statementCount: Int) -> some View {
-        AppIconMenuButton(
-            systemImage: "ellipsis",
-            label: pluginLocalization.string("More")
-        ) {
+        AppIconMenuButton(systemImage: "ellipsis") {
             if statementCount > 1 {
                 Button(
                     "\(pluginLocalization.string("Run All")) (\(statementCount))",
@@ -364,6 +361,8 @@ public struct MainView: View {
             Button(pluginLocalization.string("Disconnect"), systemImage: "bolt.horizontal.circle", action: { Task { await viewModel.disconnect() } })
                 .accessibilityIdentifier("database.query.disconnect")
         }
+        .help(pluginLocalization.string("More"))
+        .accessibilityLabel(pluginLocalization.string("More"))
         .accessibilityIdentifier("database.query.more")
     }
 

@@ -108,10 +108,7 @@ struct DatabaseSidebarHeaderBar: View {
             }
 
             if !menuActions.isEmpty {
-                AppIconMenuButton(
-                    systemImage: "ellipsis",
-                    label: pluginLocalization.string("More")
-                ) {
+                AppIconMenuButton(systemImage: "ellipsis") {
                     ForEach(Array(menuActions.enumerated()), id: \.offset) { index, item in
                         Button {
                             item.action()
@@ -122,6 +119,8 @@ struct DatabaseSidebarHeaderBar: View {
                         .accessibilityIdentifier(identifier("menu.\(index)"))
                     }
                 }
+                .help(pluginLocalization.string("More"))
+                .accessibilityLabel(pluginLocalization.string("More"))
                 .accessibilityIdentifier(identifier("more"))
             }
         }

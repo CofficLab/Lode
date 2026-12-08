@@ -97,10 +97,7 @@ public struct DatabaseWorkspaceView: View {
     /// 工作区右上角的唯一浮动按钮：「表浏览操作 / 新建标签 / 重开标签 / 建表 / 导入 / 导出 /
     /// ER 图 / Inspector 开关」全部收进这个菜单，不再以一排图标压在内容工具条上。
     private var moreMenu: some View {
-        AppIconMenuButton(
-            systemImage: "ellipsis",
-            label: pluginLocalization.string("More")
-        ) {
+        AppIconMenuButton(systemImage: "ellipsis") {
             if viewModel.isConnected, viewModel.openTableObject != nil {
                 tableActions
                 Divider()
@@ -159,6 +156,8 @@ public struct DatabaseWorkspaceView: View {
                 Label(pluginLocalization.string("Toggle Inspector"), systemImage: "sidebar.trailing")
             }
         }
+        .help(pluginLocalization.string("More"))
+        .accessibilityLabel(pluginLocalization.string("More"))
         .accessibilityIdentifier("database.workspace.more")
     }
 
