@@ -235,6 +235,9 @@ struct QueryResultView: View {
                 .font(.appMicroEmphasized)
                 .foregroundStyle(theme.textSecondary)
                 .frame(width: Self.rowNumberWidth, alignment: .center)
+                // 行号列必须和数据单元格同高：否则只有文字行高，背景与边框缩成小方块，
+                // 与右侧连续的网格线错位。
+                .frame(maxHeight: .infinity)
                 .border(theme.appSubtleBorder)
                 .accessibilityHidden(true)
             ForEach(orderedColumnIndices, id: \.self) { colIndex in
@@ -328,6 +331,8 @@ struct QueryResultView: View {
                 .font(.appMicro)
                 .foregroundStyle(isDeleted ? theme.error : theme.textSecondary)
                 .frame(width: Self.rowNumberWidth, alignment: .center)
+                // 与数据单元格同高，背景与边框才能铺满整行（见 headerRow 的说明）。
+                .frame(maxHeight: .infinity)
                 .background(isDeleted ? theme.error.opacity(0.1) : theme.appListRowBackground)
                 .border(theme.appSubtleBorder.opacity(0.7))
                 .accessibilityLabel(String(format: pluginLocalization.string("Row %d"), rowIndex + 1))
@@ -399,6 +404,8 @@ struct QueryResultView: View {
                 .font(.appMicroEmphasized)
                 .foregroundStyle(theme.success)
                 .frame(width: Self.rowNumberWidth, alignment: .center)
+                // 与数据单元格同高，背景与边框才能铺满整行（见 headerRow 的说明）。
+                .frame(maxHeight: .infinity)
                 .background(theme.success.opacity(0.08))
                 .border(theme.appSubtleBorder.opacity(0.7))
                 .accessibilityLabel(pluginLocalization.string("New row"))
