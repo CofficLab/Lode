@@ -1,254 +1,470 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Ask about your schema, draft SQL, or explain a query." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ask about your schema, draft SQL, or explain a query."
+  "sourceLanguage": "en",
+  "strings": {
+    "Ask about your schema, draft SQL, or explain a query.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以询问表结构、起草 SQL，或解释一段查询。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以询问表结构、起草 SQL，或解释一段查询。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以詢問表結構、起草 SQL，或解釋一段查詢。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以詢問表結構、起草 SQL，或解釋一段查詢。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以詢問資料表結構、起草 SQL，或解釋一段查詢。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以詢問資料表結構、起草 SQL，或解釋一段查詢。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以詢問資料表結構、起草 SQL，或解釋一段查詢。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以詢問資料表結構、起草 SQL，或解釋一段查詢。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スキーマについて質問したり、SQL を作成したり、クエリを説明させたりできます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキーマについて質問したり、SQL を作成したり、クエリを説明させたりできます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스키마에 대해 질문하고 SQL을 작성하거나 쿼리를 설명해 보세요."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스키마에 대해 질문하고 SQL을 작성하거나 쿼리를 설명해 보세요."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pregunta sobre tu esquema, redacta SQL o explica una consulta."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregunta sobre tu esquema, redacta SQL o explica una consulta."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Posez des questions sur votre schéma, rédigez du SQL ou expliquez une requête."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posez des questions sur votre schéma, rédigez du SQL ou expliquez une requête."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Frag nach deinem Schema, entwirf SQL oder lass dir eine Abfrage erklären."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frag nach deinem Schema, entwirf SQL oder lass dir eine Abfrage erklären."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chiedi informazioni sul tuo schema, sulla bozza dell'SQL o spiega una query."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiedi informazioni sul tuo schema, sulla bozza dell'SQL o spiega una query."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pergunte sobre seu esquema, rascunhe SQL ou explique uma consulta."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pergunte sobre seu esquema, rascunhe SQL ou explique uma consulta."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Спросите о вашей схеме, набросайте SQL или объясните запрос."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спросите о вашей схеме, набросайте SQL или объясните запрос."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اسأل عن مخططك، أو قم بصياغة مسودة SQL، أو اشرح استعلامًا."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسأل عن مخططك، أو قم بصياغة مسودة SQL، أو اشرح استعلامًا."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Şemanız hakkında soru sorun, SQL taslağı hazırlayın veya bir sorguyu açıklayın."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şemanız hakkında soru sorun, SQL taslağı hazırlayın veya bir sorguyu açıklayın."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vraag naar uw schema, stel een SQL op of leg een vraag uit."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vraag naar uw schema, stel een SQL op of leg een vraag uit."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zapytaj o swój schemat, przygotuj wersję roboczą SQL lub wyjaśnij zapytanie."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapytaj o swój schemat, przygotuj wersję roboczą SQL lub wyjaśnij zapytanie."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hỏi về lược đồ của bạn, bản nháp SQL hoặc giải thích một truy vấn."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hỏi về lược đồ của bạn, bản nháp SQL hoặc giải thích một truy vấn."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ถามเกี่ยวกับสคีมา ร่าง SQL หรืออธิบายแบบสอบถาม"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ถามเกี่ยวกับสคีมา ร่าง SQL หรืออธิบายแบบสอบถาม"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tanyakan tentang skema Anda, draf SQL, atau jelaskan kueri."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanyakan tentang skema Anda, draf SQL, atau jelaskan kueri."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregunta sobre tu esquema, redacta SQL o explica una consulta."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapytaj o swój schemat, przygotuj wersję roboczą SQL lub wyjaśnij zapytanie."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pregunta sobre tu esquema, redacta SQL o explica una consulta."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posez des questions sur votre schéma, rédigez du SQL ou expliquez une requête."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanyakan tentang skema Anda, draf SQL, atau jelaskan kueri."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pergunte sobre seu esquema, rascunhe SQL ou explique uma consulta."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiedi informazioni sul tuo schema, sulla bozza dell'SQL o spiega una query."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapytaj o swój schemat, przygotuj wersję roboczą SQL lub wyjaśnij zapytanie."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask about your schema, draft SQL, or explain a query."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спросите о вашей схеме, набросайте SQL или объясните запрос."
           }
         }
       }
     },
-    "How can I help with your database?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How can I help with your database?"
+    "How can I help with your database?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "关于你的数据库，需要我做什么？"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于你的数据库，需要我做什么？"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "關於你的資料庫，需要我做什麼？"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關於你的資料庫，需要我做什麼？"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "關於你的資料庫，需要我做什麼？"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關於你的資料庫，需要我做什麼？"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "關於你的資料庫，需要我做什麼？"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關於你的資料庫，需要我做什麼？"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "データベースについて何をお手伝いしましょうか？"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データベースについて何をお手伝いしましょうか？"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "데이터베이스에 대해 무엇을 도와드릴까요?"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터베이스에 대해 무엇을 도와드릴까요?"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¿En qué puedo ayudarte con tu base de datos?"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿En qué puedo ayudarte con tu base de datos?"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comment puis-je vous aider avec votre base de données ?"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment puis-je vous aider avec votre base de données ?"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wie kann ich dir mit deiner Datenbank helfen?"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wie kann ich dir mit deiner Datenbank helfen?"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come posso aiutarti con il tuo database?"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come posso aiutarti con il tuo database?"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Como posso ajudar com seu banco de dados?"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como posso ajudar com seu banco de dados?"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Как я могу помочь с вашей базой данных?"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как я могу помочь с вашей базой данных?"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كيف يمكنني المساعدة في قاعدة البيانات الخاصة بك؟"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف يمكنني المساعدة في قاعدة البيانات الخاصة بك؟"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Veritabanınıza nasıl yardımcı olabilirim?"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veritabanınıza nasıl yardımcı olabilirim?"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoe kan ik helpen met uw database?"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoe kan ik helpen met uw database?"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jak mogę pomóc z Twoją bazą danych?"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak mogę pomóc z Twoją bazą danych?"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tôi có thể giúp gì với cơ sở dữ liệu của bạn?"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tôi có thể giúp gì với cơ sở dữ liệu của bạn?"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ฉันจะช่วยเรื่องฐานข้อมูลของคุณได้อย่างไร?"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ฉันจะช่วยเรื่องฐานข้อมูลของคุณได้อย่างไร?"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bagaimana saya bisa membantu dengan database Anda?"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagaimana saya bisa membantu dengan database Anda?"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿En qué puedo ayudarte con tu base de datos?"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak mogę pomóc z Twoją bazą danych?"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿En qué puedo ayudarte con tu base de datos?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment puis-je vous aider avec votre base de données ?"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagaimana saya bisa membantu dengan database Anda?"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como posso ajudar com seu banco de dados?"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come posso aiutarti con il tuo database?"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak mogę pomóc z Twoją bazą danych?"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How can I help with your database?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как я могу помочь с вашей базой данных?"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
