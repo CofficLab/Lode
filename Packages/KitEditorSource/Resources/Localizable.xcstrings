@@ -126,67 +126,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todas"
+            "value": "Tot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystko"
+            "value": "Vše"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Alle"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Όλα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todas"
+            "value": "Todo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Kaikki"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toutes"
+            "value": "Tout"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "הכול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "सभी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Sve"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Összes"
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Alle"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos"
+            "value": "Tudo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutto"
+            "value": "Tot"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystko"
+            "value": "Všetko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Alla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все"
+            "value": "Усі"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contiene"
+            "value": "Conté"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zawiera"
+            "value": "Obsahuje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Indeholder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Περιέχει"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Sisältää"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "מכיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "इसमें शामिल है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Sadrži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Tartalmazza"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berisi"
+            "value": "Mengandungi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Inneholder"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contiene"
+            "value": "Conține"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zawiera"
+            "value": "Obsahuje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contains"
+            "value": "Innehåller"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Содержит"
+            "value": "Містить"
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hecho"
+            "value": "Fet"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gotowe"
+            "value": "Hotovo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Færdig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Τέλος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hecho"
+            "value": "Listo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "סיום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "पूर्ण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Gotovo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Kész"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Ferdig"
           }
         },
         "pt-PT": {
@@ -674,19 +674,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fatto"
+            "value": "Gata"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gotowe"
+            "value": "Hotovo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Klart"
           }
         },
         "uk": {
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Termina con"
+            "value": "Acaba en"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kończy się na"
+            "value": "Končí na"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Slutter med"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Τελειώνει με"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Termina con"
+            "value": "Termina en"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Päättyy"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "מסתיים ב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "इसके साथ समाप्त होता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Završava s"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Ezzel végződik:"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berakhir Dengan"
+            "value": "Berakhir dengan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Slutter med"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Termina com"
+            "value": "Termina em"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finisce con"
+            "value": "Se termină cu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kończy się na"
+            "value": "Končí na"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ends With"
+            "value": "Slutar med"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заканчивается на"
+            "value": "Закінчується на"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar"
+            "value": "Cerca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Znajdź"
+            "value": "Najít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Søg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Εύρεση"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Etsi"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "חיפוש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Pronađi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Keresés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temukan"
+            "value": "Cari"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Søk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encontrar"
+            "value": "Localizar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trova"
+            "value": "Găsește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Znajdź"
+            "value": "Hľadať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find"
+            "value": "Sök"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Найти"
+            "value": "Знайти"
           }
         }
       }
@@ -1286,79 +1286,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Palabra completa"
+            "value": "Coincideix amb la paraula"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasuje do słowa"
+            "value": "Shoduje se se slovem"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Matcher ord"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Ταιριάζει με λέξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Palabra completa"
+            "value": "Coincide con la palabra"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Vastaa sanaa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mot entier"
+            "value": "Correspond au mot"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "תואם מילה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "शब्द से मेल खाता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Podudara se s riječju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Szóra illeszkedik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cocok dengan Kata"
+            "value": "Padan dengan Perkataan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Samsvarer med ord"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Corrisponde alla parola"
+            "value": "Se potrivește cuvântului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasuje do słowa"
+            "value": "Zhoduje sa so slovom"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matches Word"
+            "value": "Matchar ord"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Соответствует слову"
+            "value": "Збігається зі словом"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siguiente coincidencia"
+            "value": "Coincidència següent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Następny mecz"
+            "value": "Další shoda"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Næste match"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Επόμενη αντιστοίχιση"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Seuraava osuma"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "ההתאמה הבאה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "अगला मिलान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Sljedeće podudaranje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Következő találat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pertandingan Berikutnya"
+            "value": "Padanan Seterusnya"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Neste treff"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Próxima partida"
+            "value": "Correspondência seguinte"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prossima partita"
+            "value": "Următoarea potrivire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Następny mecz"
+            "value": "Ďalšia zhoda"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Next Match"
+            "value": "Nästa träff"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Следующий матч"
+            "value": "Наступний збіг"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Coincidencia anterior"
+            "value": "Coincidència anterior"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poprzedni mecz"
+            "value": "Předchozí shoda"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Forrige match"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Προηγούμενη αντιστοίχιση"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Edellinen osuma"
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "ההתאמה הקודמת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "पिछला मिलान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Prethodno podudaranje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Előző találat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pertandingan Sebelumnya"
+            "value": "Padanan Sebelum"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Forrige treff"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Partida anterior"
+            "value": "Correspondência anterior"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Partita precedente"
+            "value": "Potrivirea anterioară"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poprzedni mecz"
+            "value": "Predchádzajúca zhoda"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Previous Match"
+            "value": "Föregående träff"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предыдущий матч"
+            "value": "Попередній збіг"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expresión regular"
+            "value": "Expressió regular"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyrażenie regularne"
+            "value": "Regulární výraz"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Regulært udtryk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Κανονική έκφραση"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Säännöllinen lauseke"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "ביטוי רגולרי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "नियमित अभिव्यक्ति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Regularni izraz"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Reguláris kifejezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspresi Reguler"
+            "value": "Ungkapan Biasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Regulært uttrykk"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espressione regolare"
+            "value": "Expresie regulată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyrażenie regularne"
+            "value": "Regulárny výraz"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regular Expression"
+            "value": "Reguljärt uttryck"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Регулярное выражение"
+            "value": "Регулярний вираз"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reemplazar"
+            "value": "Substitueix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymień"
+            "value": "Nahradit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Erstat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Αντικατάσταση"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Korvaa"
           }
         },
         "fr-CA": {
@@ -2256,25 +2256,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "החלף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Zamijeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Csere"
           }
         },
         "ms": {
@@ -2286,7 +2286,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Erstatt"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sostituisci"
+            "value": "Înlocuiește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymień"
+            "value": "Nahradiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replace"
+            "value": "Ersätt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заменить"
+            "value": "Замінити"
           }
         }
       }
@@ -2446,37 +2446,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empieza con"
+            "value": "Comença amb"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaczyna się od"
+            "value": "Začíná na"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Starter med"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Ξεκινά με"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empieza con"
+            "value": "Empieza por"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Alkaa"
           }
         },
         "fr-CA": {
@@ -2488,37 +2488,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "מתחיל ב-"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "से शुरू होता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Počinje s"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Ezzel kezdődik:"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimulai Dengan"
+            "value": "Bermula Dengan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Starter med"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia con"
+            "value": "Începe cu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaczyna się od"
+            "value": "Začína na"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starts With"
+            "value": "Börjar med"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Начинается с"
+            "value": "Починається з"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Con"
+            "value": "Amb"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z"
+            "value": "S"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "Med"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "Με"
           }
         },
         "es-419": {
@@ -2708,37 +2708,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "Kanssa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Par"
+            "value": "Avec"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "עם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "के साथ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "S"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "Ezzel:"
           }
         },
         "ms": {
@@ -2750,7 +2750,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "Med"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Con"
+            "value": "Cu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z"
+            "value": "S"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "With"
+            "value": "Med"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "С"
+            "value": "З"
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ciclo continuo"
+            "value": "Recorre circularment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Owiń się"
+            "value": "Zalomit kolem dokola"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Rul rundt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Κυκλική αναζήτηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ciclo continuo"
+            "value": "Continuar desde el principio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Jatka alusta"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "גלגל מחדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "चक्रीय खोज"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Kruži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Körkörös"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bungkus Sekitar"
+            "value": "Pusing Semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Rull rundt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envolver"
+            "value": "Voltar ao início"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avvolgere"
+            "value": "Reia de la capăt"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Owiń się"
+            "value": "Zalomiť dookola"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wrap Around"
+            "value": "Rulla runt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обернуть вокруг"
+            "value": "По колу"
           }
         }
       }

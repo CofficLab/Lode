@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista raíz"
+            "value": "Vista arrel"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widok korzenia"
+            "value": "Kořenové zobrazení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Rodvisning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Ριζική προβολή"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Juurinäkymä"
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "תצוגת שורש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "मूल दृश्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Korijenski prikaz"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Gyökérnézet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilan Akar"
+            "value": "Paparan Akar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Rotvisning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualização raiz"
+            "value": "Vista raiz"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista radice"
+            "value": "Vizualizare rădăcină"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Widok korzenia"
+            "value": "Koreňové zobrazenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Root View"
+            "value": "Rotvy"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Корневой вид"
+            "value": "Кореневе подання"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona un elemento de la ActivityBar para empezar"
+            "value": "Selecciona un element de la barra d'activitat per començar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć, wybierz element z paska aktywności"
+            "value": "Vyberte položku na panelu aktivit a začněte"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Vælg et element i aktivitetslinjen for at komme i gang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Επιλέξτε ένα στοιχείο από τη γραμμή δραστηριοτήτων για να ξεκινήσετε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona un elemento de la ActivityBar para empezar"
+            "value": "Selecciona un elemento de la barra de actividad para empezar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Valitse kohde toimintopalkista aloittaaksesi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez un élément dans l’ActivityBar pour commencer"
+            "value": "Sélectionnez un élément de la barre d'activité pour commencer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "בחר פריט מסרגל הפעילות כדי להתחיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "शुरू करने के लिए गतिविधि बार से कोई आइटम चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Odaberi stavku na traci aktivnosti za početak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Válassz egy elemet a tevékenységsávból a kezdéshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih item dari ActivityBar untuk memulai"
+            "value": "Pilih item daripada Bar Aktiviti untuk bermula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Velg et element fra aktivitetslinjen for å komme i gang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um item da ActivityBar para começar"
+            "value": "Seleciona um item da barra de atividades para começar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un elemento dalla barra delle attività per iniziare"
+            "value": "Selectează un element din bara de activitate pentru a începe"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć, wybierz element z paska aktywności"
+            "value": "Vyberte položku na paneli aktivít a začnite"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select an item from the ActivityBar to get started"
+            "value": "Välj ett objekt i aktivitetsfältet för att komma igång"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите элемент на панели активности, чтобы начать"
+            "value": "Виберіть елемент на панелі дій, щоб почати"
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bienvenido a Lumi"
+            "value": "Benvingut a Lumi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Witamy w Lumi"
+            "value": "Vítejte v Lumi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Velkommen til Lumi"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Καλώς ήρθατε στο Lumi"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bienvenido a Lumi"
+            "value": "Te damos la bienvenida a Lumi"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Tervetuloa Lumiin"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "ברוך הבא ל-Lumi"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Lumi में आपका स्वागत है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Dobro došao u Lumi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Üdvözöl a Lumi"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selamat datang di Lumi"
+            "value": "Selamat Datang ke Lumi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Velkommen til Lumi"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bem-vindo à Lumi"
+            "value": "Bem-vindo ao Lumi"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Benvenuti a Lumi"
+            "value": "Bun venit în Lumi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Witamy w Lumi"
+            "value": "Vitajte v Lumi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Welcome to Lumi"
+            "value": "Välkommen till Lumi"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добро пожаловать в Люми"
+            "value": "Ласкаво просимо до Lumi"
           }
         }
       }

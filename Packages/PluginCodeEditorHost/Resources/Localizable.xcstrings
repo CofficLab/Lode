@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Host del editor"
+            "value": "Amfitrió de l'editor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Redaktor Gospodarz"
+            "value": "Hostitel editoru"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Editorvært"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Κεντρικός επεξεργαστής"
           }
         },
         "es-419": {
@@ -156,79 +156,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Editorin isäntä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hôte de l’éditeur"
+            "value": "Hôte de l'éditeur"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "מארח העורך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "एडिटर होस्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Hostitel uređivača"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Szerkesztőgazda"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembawa acara Editor"
+            "value": "Hos Editor"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Editorvert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anfitrião do Editor"
+            "value": "Anfitrião do editor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ospite redattore"
+            "value": "Gazda editorului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Redaktor Gospodarz"
+            "value": "Hostiteľ editora"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Host"
+            "value": "Redigeringsvärd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор Хозяин"
+            "value": "Хост редактора"
           }
         }
       }
@@ -364,19 +364,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor niedostępny"
+            "value": "Editor není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "Editor ikke tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "Ο επεξεργαστής δεν είναι διαθέσιμος"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "Editori ei saatavilla"
           }
         },
         "fr-CA": {
@@ -400,25 +400,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "העורך לא זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "एडिटर उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "Uređivač nije dostupan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "A szerkesztő nem érhető el"
           }
         },
         "ms": {
@@ -430,37 +430,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "Editoren er ikke tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor indisponível"
+            "value": "Editor não disponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Redattore non disponibile"
+            "value": "Editor indisponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor niedostępny"
+            "value": "Editor nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor unavailable"
+            "value": "Redigeraren är inte tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор недоступен"
+            "value": "Редактор недоступний"
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abriendo archivo…"
+            "value": "S'està obrint el fitxer…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwieram plik…"
+            "value": "Otevírání souboru…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Åbner fil…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Άνοιγμα αρχείου…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abriendo archivo…"
+            "value": "Abriendo el archivo…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Avataan tiedostoa…"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "פותח קובץ…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "फ़ाइल खोली जा रही है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Otvaranje datoteke…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Fájl megnyitása…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membuka berkas…"
+            "value": "Membuka fail…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Åpner fil…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrindo arquivo…"
+            "value": "A abrir o ficheiro…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apertura del file…"
+            "value": "Se deschide fișierul…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwieram plik…"
+            "value": "Otváranie súboru…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opening file…"
+            "value": "Öppnar fil…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открытие файла…"
+            "value": "Відкриття файлу…"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ningún archivo abierto"
+            "value": "No hi ha cap fitxer obert"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żaden plik nie jest otwarty"
+            "value": "Není otevřen žádný soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Ingen fil åben"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Δεν είναι ανοιχτό αρχείο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ningún archivo abierto"
+            "value": "No hay ningún archivo abierto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Ei tiedostoa auki"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "אין קובץ פתוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "कोई फ़ाइल खुली नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Nema otvorene datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Nincs megnyitott fájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada file yang terbuka"
+            "value": "Tiada fail dibuka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Ingen fil åpen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum arquivo aberto"
+            "value": "Nenhum ficheiro aberto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun file aperto"
+            "value": "Niciun fișier deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żaden plik nie jest otwarty"
+            "value": "Nie je otvorený žiadny súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No file open"
+            "value": "Ingen fil öppen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ни один файл не открыт"
+            "value": "Файл не відкрито"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona edición de código compartida y resaltado de sintaxis."
+            "value": "Proporciona edició de codi font i ressaltat de sintaxi compartits."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia współdzieloną edycję źródeł i podświetlanie składni."
+            "value": "Poskytuje sdílené úpravy zdrojového kódu a zvýrazňování syntaxe."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Tilbyder delt kildekoderedigering og syntaksfremhævning."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Παρέχει κοινή επεξεργασία πηγαίου κώδικα και επισήμανση σύνταξης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona edición de código compartida y resaltado de sintaxis."
+            "value": "Proporciona edición de código fuente y resaltado de sintaxis compartidos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Tarjoaa jaetun lähdekoodin muokkauksen ja syntaksin korostuksen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fournit l’édition de source partagée et la coloration syntaxique."
+            "value": "Fournit une édition de code source et une coloration syntaxique partagées."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "מספק עריכת קוד מקור והדגשת תחביר משותפות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "साझा स्रोत संपादन और सिंटैक्स हाइलाइटिंग प्रदान करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Pruža dijeljeno uređivanje izvornog koda i isticanje sintakse."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Megosztott forráskódszerkesztést és szintaxis-kiemelést biztosít."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyediakan pengeditan sumber bersama dan penyorotan sintaksis."
+            "value": "Menyediakan penyuntingan kod sumber dan penyerlahan sintaks dikongsi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Tilbyr delt kildekoderedigering og syntaksutheving."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornece edição de código-fonte compartilhada e destaque de sintaxe."
+            "value": "Fornece edição de código-fonte e realce de sintaxe partilhados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornisce la modifica della fonte condivisa e l'evidenziazione della sintassi."
+            "value": "Oferă editare de cod sursă și evidențiere a sintaxei partajate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia współdzieloną edycję źródeł i podświetlanie składni."
+            "value": "Poskytuje zdieľané úpravy zdrojového kódu a zvýrazňovanie syntaxe."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides shared source editing and syntax highlighting."
+            "value": "Erbjuder delad källkodsredigering och syntaxmarkering."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обеспечивает редактирование общего исходного кода и подсветку синтаксиса."
+            "value": "Надає спільне редагування вихідного коду й підсвічування синтаксису."
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona un archivo en el Explorador para empezar a editar."
+            "value": "Selecciona un fitxer de l'explorador per començar a editar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć edycję, wybierz plik w Eksploratorze."
+            "value": "Vyberte soubor v Průzkumníkovi a začněte upravovat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Vælg en fil i Stifinderen for at begynde at redigere."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Επιλέξτε ένα αρχείο από την Εξερεύνηση για να ξεκινήσετε την επεξεργασία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecciona un archivo en el Explorador para empezar a editar."
+            "value": "Selecciona un archivo del explorador para empezar a editar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Valitse tiedosto Resurssienhallinnasta aloittaaksesi muokkauksen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez un fichier dans l’Explorateur pour commencer à modifier."
+            "value": "Sélectionnez un fichier dans l'Explorateur pour commencer à modifier."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "בחר קובץ מהסייר כדי להתחיל לערוך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "संपादन शुरू करने के लिए एक्सप्लोरर से फ़ाइल चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Odaberi datoteku iz Preglednika za početak uređivanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Válassz egy fájlt az Intézőből a szerkesztés megkezdéséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih file dari Explorer untuk mulai mengedit."
+            "value": "Pilih fail daripada Penjelajah untuk mula menyunting."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Velg en fil fra Utforskeren for å begynne å redigere."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um arquivo no Explorer para começar a editar."
+            "value": "Seleciona um ficheiro do Explorador para começar a editar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un file da Explorer per iniziare la modifica."
+            "value": "Selectează un fișier din Explorer pentru a începe editarea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby rozpocząć edycję, wybierz plik w Eksploratorze."
+            "value": "Vyberte súbor v Prieskumníkovi a začnite upravovať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a file from the Explorer to begin editing."
+            "value": "Välj en fil i Utforskaren för att börja redigera."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите файл в Проводнике, чтобы начать редактирование."
+            "value": "Виберіть файл у провіднику, щоб почати редагування."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El servicio del editor ya no está disponible."
+            "value": "El servei d'edició ja no està disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usługa edytora nie jest już dostępna."
+            "value": "Služba editoru již není dostupná."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "Editor-tjenesten er ikke længere tilgængelig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "Η υπηρεσία επεξεργαστή δεν είναι πλέον διαθέσιμη."
           }
         },
         "es-419": {
@@ -1548,79 +1548,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "Editoripalvelu ei ole enää käytettävissä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le service de l’éditeur n’est plus disponible."
+            "value": "Le service de l'éditeur n'est plus disponible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "שירות העורך אינו זמין עוד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "एडिटर सेवा अब उपलब्ध नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "Usluga uređivača više nije dostupna."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "A szerkesztőszolgáltatás már nem érhető el."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Layanan editor tidak lagi tersedia."
+            "value": "Perkhidmatan editor tidak lagi tersedia."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "Editor-tjenesten er ikke lenger tilgjengelig."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O serviço de edição não está mais disponível."
+            "value": "O serviço do editor já não está disponível."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il servizio editor non è più disponibile."
+            "value": "Serviciul editorului nu mai este disponibil."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usługa edytora nie jest już dostępna."
+            "value": "Služba editora už nie je dostupná."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor service is no longer available."
+            "value": "Redigerartjänsten är inte längre tillgänglig."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Служба редактирования больше не доступна."
+            "value": "Служба редактора більше недоступна."
           }
         }
       }
