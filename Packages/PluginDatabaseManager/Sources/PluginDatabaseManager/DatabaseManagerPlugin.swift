@@ -135,6 +135,10 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
                                 fallbackTitle: self.metadata.name
                             )
                         },
+                        // 「更多」菜单落在工具栏右侧，内容区不再叠加浮动按钮。
+                        ToolbarItem(id: "\(self.id).more", title: self.metadata.name, placement: .trailing, category: .global, order: 10) {
+                            DatabaseMoreMenuView(viewModel: self.viewModel)
+                        },
                     ])
                 } else {
                     DatabaseSQLProposalRuntime.shared.deactivate(viewModel: self.viewModel)
@@ -147,7 +151,7 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
                     chat?.setActiveContext(nil)
                     chat?.setVisible(false)
                     rootView?.setContentHeaderViewHidden(false)
-                    toolbar?.removeToolbarItems(ids: ["\(self.id).title"])
+                    toolbar?.removeToolbarItems(ids: ["\(self.id).title", "\(self.id).more"])
                 }
             },
         ])
@@ -196,7 +200,7 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
             kernel.resolveProvider((any RootViewProviding).self)?.setRailViewVisible(railView?.hasVisibleTabs ?? false)
         }
         kernel.resolveProvider((any ContentViewProviding).self)?.setContentView(nil)
-        kernel.resolveProvider((any ToolbarProviding).self)?.removeToolbarItems(ids: ["\(id).title"])
+        kernel.resolveProvider((any ToolbarProviding).self)?.removeToolbarItems(ids: ["\(id).title", "\(id).more"])
         kernel.resolveProvider((any ExternalFileOpening).self)?.unregisterHandlers(pluginID: id)
         let tools = kernel.resolveProvider((any ToolManagerProviding).self)
         tools?.remove(id: DatabaseListConnectionsV2Tool.toolName)

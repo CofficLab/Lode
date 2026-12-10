@@ -64,6 +64,12 @@ struct QueryResultView: View {
     var findMatches: Set<GridFind.CellPosition> = []
     /// 当前活动查找匹配（更强高亮）。
     var activeFindMatch: GridFind.CellPosition? = nil
+    /// 内容估算宽度的惰性缓存（引用类型，随视图值重建而失效）。
+    private let estimatedWidthsBox = EstimatedWidthsBox()
+
+    private final class EstimatedWidthsBox {
+        var value: [CGFloat]?
+    }
 
     // MARK: - Editing state
 
@@ -78,6 +84,8 @@ struct QueryResultView: View {
     /// 拖拽起始宽度与实时宽度。
     @State private var resizeStartWidth: CGFloat = 0
     @State private var resizeLiveWidth: CGFloat = 0
+    /// 悬停的表头列索引（nil 表示无）：列宽手柄仅在悬停或拖拽时显示。
+    @State private var hoveredColumnIndex: Int? = nil
     /// 选中的单元格（单击选择，⌘ 单击增减，⇧ 单击矩形范围）。
     @State private var selectedCells: Set<CellKey> = []
     /// 范围选择的锚点单元格。
@@ -212,8 +220,12 @@ struct QueryResultView: View {
     }
 
     /// 按列名 + 前 50 行内容估算的列宽（有界采样，百万行不劣化）。
+    /// 每个视图值只算一次：body 每次重算都会被所有可见单元格访问，重算会拖垮拖拽帧率。
     private var estimatedWidths: [CGFloat] {
-        GridColumnLayout.estimateWidths(columns: result.columns, rows: result.rows) { content(for: $0) }
+        if let cached = estimatedWidthsBox.value { return cached }
+        let widths = GridColumnLayout.estimateWidths(columns: result.columns, rows: result.rows) { content(for: $0) }
+        estimatedWidthsBox.value = widths
+        return widths
     }
 
     /// 某数据列的基础宽度：用户覆盖优先，否则内容估算。
@@ -245,7 +257,8 @@ struct QueryResultView: View {
             }
             Spacer(minLength: 0)
         }
-        .background(theme.appToolbarBackground)
+        // appToolbarBackground 只有 6% 不透明度；吸顶后行会从下方滚过，需垫不透明底色否则透字。
+        .background(theme.appWindowBackground.overlay(theme.appToolbarBackground))
     }
 
     @ViewBuilder
@@ -286,10 +299,12 @@ struct QueryResultView: View {
             }
             if onResizeColumn != nil {
                 resizeHandle(for: name, colIndex: colIndex)
+                    .opacity(hoveredColumnIndex == colIndex || resizingColumn == name ? 1 : 0)
                     .accessibilityHidden(true)
             }
         }
         .frame(width: cellWidth)
+        .onHover { hoveredColumnIndex = $0 ? colIndex : nil }
         .accessibilityElement(children: .combine)
         .accessibilityLabel(name)
         .accessibilityValue(isSorted
@@ -306,7 +321,8 @@ struct QueryResultView: View {
             .frame(width: 4)
             .contentShape(Rectangle())
             .gesture(
-                DragGesture(minimumDistance: 1)
+                // 位移固定用屏幕坐标计算：手柄本身随列宽移动，固定坐标空间让 translation 与布局变化解耦。
+                DragGesture(minimumDistance: 1, coordinateSpace: .global)
                     .onChanged { value in
                         if resizingColumn != name {
                             resizingColumn = name
