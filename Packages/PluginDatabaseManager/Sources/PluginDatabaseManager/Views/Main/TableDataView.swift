@@ -1,10 +1,11 @@
 import LumiUI
 import SwiftUI
 
-/// 统一的表数据浏览视图：顶部标题栏 + 分页条 + 结果区。
+/// 统一的表数据浏览视图：分页条 + 结果区。
 ///
 /// 当 ``DatabaseViewModel/openTableObject`` 非空时由 ``MainView`` 显示，
 /// 适用于 SQLite/MySQL/PostgreSQL（Redis 走键浏览路径）。
+/// 标题与行数显示在窗口工具栏（``DatabaseToolbarTitleView``），
 /// 分页通过 `LIMIT/OFFSET`，行数通过后台 `COUNT(*)` 异步填充。
 struct TableDataView: View {
     @LumiUI.LumiTheme private var theme: any LumiUITheme
@@ -14,8 +15,6 @@ struct TableDataView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            header
-            AppDivider()
             if viewModel.gridFindVisible {
                 gridFindBar
                 AppDivider()
@@ -189,47 +188,6 @@ struct TableDataView: View {
         return parts.isEmpty
             ? pluginLocalization.string("No changes")
             : parts.joined(separator: " · ") + " " + pluginLocalization.string("unsaved")
-    }
-
-    // MARK: - Header
-
-    private var header: some View {
-        HStack(spacing: 8) {
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title)
-                    .font(.appBodyEmphasized)
-                    .foregroundColor(theme.textPrimary)
-                    .lineLimit(1)
-                    .truncationMode(.middle)
-                if let count = viewModel.tableRowCount {
-                    Text("\(viewModel.tableRowCountIsApproximate ? "~" : "")\(count.formatted()) \(pluginLocalization.string("rows"))")
-                        .font(.appCaption)
-                        .foregroundColor(theme.textSecondary)
-                        .help(viewModel.tableRowCountIsApproximate
-                              ? pluginLocalization.string("Approximate row count")
-                              : pluginLocalization.string("Exact row count"))
-                } else if viewModel.isLoading {
-                    Text(pluginLocalization.string("Loading…"))
-                        .font(.appCaption)
-                        .foregroundColor(theme.textSecondary)
-                }
-            }
-            Spacer()
-            if viewModel.isLoading {
-                ProgressView().scaleEffect(0.6)
-            }
-        }
-        .padding(.leading, 12)
-        // 右上角的浮动「更多」按钮由 ``DatabaseWorkspaceView`` 叠加，这里预留其宽度避免压住标题。
-        .padding(.trailing, 12 + viewModel.workspaceOverlayTrailingInset)
-        .frame(height: 48)
-        .appSurface(style: .toolbar, cornerRadius: 0)
-    }
-
-    private var title: String {
-        let conn = viewModel.selectedConfig?.name ?? ""
-        let table = viewModel.openTableObject?.name ?? ""
-        return table.isEmpty ? conn : "\(conn) / \(table)"
     }
 
     // MARK: - Pagination bar

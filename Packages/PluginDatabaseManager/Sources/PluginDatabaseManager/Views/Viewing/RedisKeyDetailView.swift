@@ -82,7 +82,7 @@ struct RedisKeyDetailView: View {
             .help(pluginLocalization.string("Delete this key"))
         }
         .padding(.leading, 12)
-        .padding(.trailing, 12 + viewModel.workspaceOverlayTrailingInset)
+        .padding(.trailing, 12)
         .frame(height: 48)
     }
 
